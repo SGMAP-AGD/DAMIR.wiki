@@ -5,7 +5,7 @@ Le fichier N a été mis en ligne sur [data.gouv.fr](https://www.data.gouv.fr/fr
 ## Origine et Filiation 
 Ce dataset vient d'un exploitation du [[DAMIR]]. 
 On peut trouver une [[version simplifiée du fichier N]] sur [OpenDataSoft](http://public.opendatasoft.com/explore/dataset/depenses-dassurance-maladie-hors-prestations-hospitalieres/?tab=table).
-Un fichier différent mais un peu plus complet est le [[Fichier R]]
+Un fichier différent mais un peu plus complet est le [[fichier R]]
 
 *** 
 ## Caractéristiques du dataset
