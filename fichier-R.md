@@ -4,12 +4,15 @@ Le fichier N a été présenté pour la première fois lors d'un hackathon le 26
 ***
 ## Origine et Filiation 
 Ce dataset vient d'un exploitation du [[DAMIR]]. 
-C'est une version enrichie du [[fichier N]]. Il contient en plus la qualité du bénéficiaire 
+C'est une version enrichie du [[fichier N]]. Il contient en plus la qualité du bénéficiaire, la CPAM du bénéficiaire et ne contient en revanche pas d'information sur la date de remboursement.
 
 *** 
 ## Caractéristiques du dataset
 ### Taille
+70 Go 
 
+### Format
+Un fichier csv par mois sur la période courant de janvier 2010 à novembre 2014.
  
 ### Variables
 Il contient les variables suivant: 
