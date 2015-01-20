@@ -4,7 +4,8 @@ Le fichier N a été mis en ligne sur [data.gouv.fr](https://www.data.gouv.fr/fr
 ***
 ## Origine et Filiation 
 Ce dataset vient d'un exploitation du [[DAMIR]]. 
-On peut trouver une [[version simplifiée du fichier N]] sur [OpenDataSoft](http://public.opendatasoft.com/explore/dataset/depenses-dassurance-maladie-hors-prestations-hospitalieres/?tab=table).  
+On peut trouver une [[version simplifiée du fichier N]] sur [OpenDataSoft](http://public.opendatasoft.com/explore/dataset/depenses-dassurance-maladie-hors-prestations-hospitalieres/?tab=table).
+Un fichier différent mais un peu plus complet est le [[Fichier R]]
 
 *** 
 ## Caractéristiques du dataset
@@ -12,5 +13,33 @@ On peut trouver une [[version simplifiée du fichier N]] sur [OpenDataSoft](http
 
  
 ### Variables
-Il contient le jeu de variables suivant: 
-***
+Il contient les variables suivant: 
+
+* coefficient global
+* dénombrement
+* nature d'assurance
+* complement d'acte
+* dépassement d'honoraires
+* spécialité exécutant
+* regroupement spécialité exécutant
+* mode d'exercice exécutant
+* libellé assurance
+* libellé du complément d'acte
+* libellé spécialité exécutant
+* libellé regroupement spécialité exécutant
+* libellé mode d'exercice exécutant
+* libellé spécialité prescripteur
+* libelle regroupement spécialité prescripteur
+* libellé mode d'exercice prescripteur
+* libellé prestation
+* libellé de la série Statistique Mensuelle
+* spécialité prescripteur
+* regroupement spécialité prescripteur
+* mode d'exercice prescripteur
+* prestation
+* base de remboursement
+* région d'affiliation du bénéficiaire
+* montant remboursé
+* taux de remboursement
+* série de la Statistique Mensuelle
+* mois et année des soins
