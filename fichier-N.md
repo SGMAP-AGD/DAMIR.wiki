@@ -43,3 +43,4 @@ Il contient les variables suivant:
 * taux de remboursement
 * série de la Statistique Mensuelle
 * mois et année des soins
+* mois et année de remboursement
