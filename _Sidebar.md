@@ -1,4 +1,4 @@
 
-* [Fichier N](Fichier N)
-* [Fichier R](Fichier R)
+* [Fichier N](fichier N)
+* [Fichier R](fichier R)
 * [OpenDamir](OpenDamir)
