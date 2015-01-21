@@ -39,7 +39,7 @@ Il contient les variables suivantes:
 * complement d'acte
 * dépassement d'honoraires
 * spécialité exécutant
-* regroupement spécialité exécutant
+* [[regroupement spécialité exécutant]]
 * mode d'exercice exécutant
 * libellé assurance
 * libellé du complément d'acte
@@ -52,7 +52,7 @@ Il contient les variables suivantes:
 * libellé prestation
 * libellé de la série Statistique Mensuelle
 * spécialité prescripteur
-* regroupement spécialité prescripteur
+* [[regroupement spécialité prescripteur]]
 * mode d'exercice prescripteur
 * prestation
 * base de remboursement
