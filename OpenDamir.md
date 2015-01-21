@@ -1,0 +1,75 @@
+|  | [[Variable]] |Libellé |
+|----|----|----|
+|  |  | |
+| PERIODE DE TRAITEMENT |  | |
+|  | [[FLX_ANN_MOI]] |Année et Mois de Traitement |
+|  |  | |
+| PRESTATION |  | |
+|  | [[PRS_NAT]] |Nature de Prestation |
+|  | [[ASU_NAT]] |Nature d'Assurance |
+|  | [[ATT_NAT]] |Nature de l'Accident du Travail |
+|  | [[CPT_ENV_TYP]] |Type d'Enveloppe |
+|  | [[CPL_COD]] |Complément d'Acte |
+|  | [[EXO_MTF]] |Motif d'Exonération du Ticket Modérateur |
+|  | [[PRS_REM_TAU]] |Taux de Remboursement |
+|  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
+|  | [[PRS_FJH_TYP]] |Type de Prise en Charge Forfait Journalier |
+|  | [[ETE_IND_TAA]] |Indicateur TAA Privé/Public |
+|  | [[PRS_PDS_QCP]] |Code Qualificatif Parcours de Soins (sortie) |
+|  | [[DRG_AFF_NAT]] |Nature du Destinataire de Règlement affiné |
+|  | [[PRS_REM_TYP]] |Type de Remboursement |
+|  |  | |
+| ORGANISME |  | |
+|  | [[ORG_CLE_ZEAT]] |ZEAT de l'Organisme de Liquidation |
+|  |  | |
+| PERIODE |  | |
+|  | [[SOI_ANN]] |Année de Soins |
+|  | [[SOI_MOI]] |Mois de Soins |
+|  |  | |
+| BENEFICIAIRE |  | |
+|  | [[BEN_SEX_COD]] |Sexe du Bénéficiaire |
+|  | [[AGE_BEN_SNDS]] |Tranche d'Age Bénéficiaire au moment des soins |
+|  | [[BEN_QLT_COD]] |Qualité du Bénéficiaire |
+|  | [[BEN_RES_ZEAT]] |ZEAT de Résidence du Bénéficiaire |
+|  | [[MTM_NAT]] |Modulation du Ticket Modérateur |
+|  | [[BEN_CMU_TOP]] |Top Bénéficiaire CMU-C |
+|  |  | |
+| EXECUTANT |  | |
+|  | [[PSE_ACT_CAT]] |Catégorie de l' Exécutant |
+|  | [[PSE_SPE_SNDS]] |Spécialité Médicale PS Exécutant |
+|  | [[PSE_ACT_SNDS]] |Nature d'Activité PS Exécutant |
+|  | [[EXE_INS_ZEAT]] |ZEAT du PS Exécutant |
+|  | [[PSE_STJ_SNDS]] |Statut Juridique PS Exécutant |
+|  | [[MFT_COD]] |Mode de Fixation des Tarifs Etb Exécutant |
+|  | [[ETE_ZEAT_COD]] |ZEAT d'Implantation Etb Exécutant |
+|  | [[ETE_TYP_SNDS]] |Type Etb Exécutant |
+|  | [[ETE_CAT_SNDS]] |Catégorie Etb Exécutant |
+|  | [[DDP_SPE_COD]] |Discipline de Prestation Etb Exécutant |
+|  | [[MDT_TYP_COD]] |Mode de Traitement Etb Exécutant |
+|  |  | |
+| PRESCRIPTEUR |  | |
+|  | [[PSP_ACT_CAT]] |Catégorie du Prescripteur |
+|  | [[PSP_SPE_SNDS]] |Spécialité Médicale PS Exécutant |
+|  | [[PSP_ACT_SNDS]] |Nature d'Activité PS Prescripteur |
+|  | [[PRE_INS_ZEAT]] |ZEAT du PS Prescripteur |
+|  | [[PSP_STJ_SNDS]] |Statut Juridique PS Prescripteur |
+|  | [[ETP_ZEAT_COD]] |ZEAT d'Implantation Etb Prescripteur |
+|  | [[ETP_CAT_SNDS]] |Catégorie Etb Prescripteur |
+|  |  | |
+| TOP PS5 |  | |
+|  | [[TOP_PS5_TRG]] |Top Périmètre hors CMU C et prestations pour information |
+|  |  | |
+| INDICATEURS |  | |
+|  | [[FLT_ACT_COG]] |Coefficient Global de la Prestation Préfiltré |
+|  | [[FLT_ACT_NBR]] |Dénombrement de la Prestation Préfiltré |
+|  | [[FLT_ACT_QTE]] |Quantité de la Prestation Préfiltrée |
+|  | [[FLT_DEP_MNT]] |Montant du Dépassement de la Prestation Préfiltré |
+|  | [[FLT_PAI_MNT]] |Montant de la Dépense de la Prestation Préfiltrée |
+|  | [[FLT_REM_MNT]] |Montant Versé/Remboursé Préfiltré |
+|  | [[PRS_ACT_COG]] |Coefficient Global |
+|  | [[PRS_ACT_NBR]] |Dénombrement |
+|  | [[PRS_ACT_QTE]] |Quantité |
+|  | [[PRS_DEP_MNT]] |Montant du Dépassement |
+|  | [[PRS_PAI_MNT]] |Montant de la Dépense  |
+|  | [[PRS_REM_MNT]] |Montant Versé/Remboursé |
+|  | [[PRS_REM_BSE]] |Base de Remboursement |
