@@ -23,15 +23,13 @@ Assurance Décès
 
 
 ### Taille
-un fichier d'environ 45 Mo par mois, soit pour la période allant de janvier 2010 à octobre 2014 environ 2,6 Go
-Pour un mois donné, on a de l'ordre de 180 000 lignes.
+Un fichier d'environ 45 Mo par mois, soit pour la période allant de janvier 2010 à octobre 2014 environ 2,6 Go. Pour un mois donné, on a de l'ordre de 180 000 lignes.
 
 ### Format
 csv
  
 ### Variables
-Des informations (noms 
-peuvent être trouver sur ce [lien](https://www.data.gouv.fr/s/resources/depenses-d-assurance-maladie-hors-prestations-hospitalieres/community/20141217-155615/descriptif_table_N.xls)
+Des informations (noms peuvent être trouver sur ce [lien](https://www.data.gouv.fr/s/resources/depenses-d-assurance-maladie-hors-prestations-hospitalieres/community/20141217-155615/descriptif_table_N.xls)
 
 Il contient les variables suivantes: 
 
