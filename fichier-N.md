@@ -15,11 +15,11 @@ Régime Général : 85% des dépenses prises en charge par l'ensemble des régim
 France métropolitaine+DOM
 	
 Champ des prestations prises en charge par l'assurance maladie concernées par ce jeux de données:	
-Soins de ville	
-Prestations en espèce Maternité	
-Incapacité permanente AT, charge d'expertise, préjudice amiante	
-Assurance Invalidité	
-Assurance Décès	
+* Soins de ville	
+* Prestations en espèce Maternité	
+* Incapacité permanente AT, charge d'expertise, préjudice amiante	
+* Assurance Invalidité	
+* Assurance Décès	
 
 
 ### Taille
