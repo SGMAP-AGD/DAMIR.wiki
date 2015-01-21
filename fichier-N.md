@@ -29,7 +29,7 @@ Un fichier d'environ 45 Mo par mois, soit pour la période allant de janvier 201
 csv
  
 ### Variables
-Des informations (noms peuvent être trouver sur ce [lien](https://www.data.gouv.fr/s/resources/depenses-d-assurance-maladie-hors-prestations-hospitalieres/community/20141217-155615/descriptif_table_N.xls)
+Des informations peuvent être trouvées sur ce [lien](https://www.data.gouv.fr/s/resources/depenses-d-assurance-maladie-hors-prestations-hospitalieres/community/20141217-155615/descriptif_table_N.xls)
 
 Il contient les variables suivantes: 
 
