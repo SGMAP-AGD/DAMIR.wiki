@@ -20,40 +20,42 @@ Un fichier existe avec la liste et les modalités des variables. On peut le trou
 
 Il contient les variables suivantes: 
 
-* coefficient global
-* dénombrement
-* nature d'assurance
-* qualité du bénéficiaire
-* cpam d'affiliation du bénéficiaire
-* complement d'acte
-* dépassement d'honoraires
-* département d'affiliation du bénéficiaire
-* spécialité exécutant
-* regroupement spécialité exécutant
-* mode d'exercice exécutant
-* libellé assurance
-* libellé qualité du bénéficiaire
-* libellé cpam d'affiliation du bénéficiaire
-* libellé du complément d'acte
-* libellé du département d'affiliation du bénéficiaire
-* libellé spécialité exécutant
-* libellé regroupement spécialité exécutant
-* libellé mode d'exercice exécutant
-* libellé spécialité prescripteur
-* libelle regroupement spécialité prescripteur
-* libellé mode d'exercice prescripteur
-* libellé prestation
-* libellé région d'affiliation du bénéficiaire
-* libellé de la série Statistique Mensuelle
-* libellé Top Sections Locales Mutualistes
-* spécialité prescripteur
-* regroupement spécialité prescripteur
-* mode d'exercice prescripteur
-* prestation
-* base de remboursement
-* région d'affiliation du bénéficiaire
-* montant remboursé
-* taux de remboursement
-* série de la Statistique Mensuelle
-* mois et année des soins
-* Top Sections Locales Mutualistes
+| variable | libellé |
+|----|----|
+| act_coe | coefficient global |
+| act_dnb | dénombrement |
+| asu_nat | nature d'assurance |
+| ben_qlt | qualité du bénéficiaire |
+| cpam | cpam d'affiliation du bénéficiaire |
+| cpl_cod | complement d'acte |
+| dep_mon | dépassement d'honoraires |
+| dpt | département d'affiliation du bénéficiaire |
+| exe_spe | spécialité exécutant |
+| exe_spe1 | regroupement spécialité exécutant |
+| exe_stj1 | mode d'exercice exécutant |
+| l_asu_nat | libellé assurance |
+| l_ben_qlt | libellé qualité du bénéficiaire |
+| l_cpam | libellé cpam d'affiliation du bénéficiaire |
+| l_cpl_cod | libellé du complément d'acte |
+| l_dpt | libellé du département d'affiliation du bénéficiaire |
+| l_exe_spe | libellé spécialité exécutant |
+| l_exe_spe1  | libellé regroupement spécialité exécutant |
+| l_exe_stj1 | libellé mode d'exercice exécutant |
+| l_pre_spe | libellé spécialité prescripteur |
+| l_pre_spe1 | libelle regroupement spécialité prescripteur |
+| l_pre_stj1 | libellé mode d'exercice prescripteur |
+| l_prs_nat | libellé prestation |
+| l_region | libellé région d'affiliation du bénéficiaire |
+| l_serie | libellé de la série Statistique Mensuelle |
+| l_top_slm | libellé Top Sections Locales Mutualistes |
+| pre_spe | spécialité prescripteur |
+| pre_spe1 | regroupement spécialité prescripteur |
+| pre_stj1 | mode d'exercice prescripteur |
+| prs_nat | prestation |
+| rec_mon | base de remboursement |
+| region | région d'affiliation du bénéficiaire |
+| rem_mon  | montant remboursé |
+| rem_tau | taux de remboursement |
+| serie | série de la Statistique Mensuelle |
+| sns_date | mois et année des soins |
+| top_slm | Top Sections Locales Mutualistes |
