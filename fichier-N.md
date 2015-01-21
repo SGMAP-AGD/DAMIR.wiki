@@ -23,7 +23,11 @@ Assurance Décès
 
 
 ### Taille
+un fichier d'environ 45 Mo par mois, soit pour la période allant de janvier 2010 à octobre 2014 environ 2,6 Go
+Pour un mois donné, on a de l'ordre de 180 000 lignes.
 
+### Format
+csv
  
 ### Variables
 Des informations (noms 
