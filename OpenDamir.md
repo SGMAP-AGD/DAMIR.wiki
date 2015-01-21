@@ -20,7 +20,7 @@
 |  | [[PRS_REM_TYP]] |Type de Remboursement |
 |  |  | |
 | ORGANISME |  | |
-|  | [[ORG_CLE_ZEAT]] |ZEAT de l'Organisme de Liquidation |
+|  | [ORG_CLE_ZEAT](ZEAT) |ZEAT de l'Organisme de Liquidation |
 |  |  | |
 | PERIODE |  | |
 |  | [[SOI_ANN]] |Année de Soins |
@@ -30,7 +30,7 @@
 |  | [[BEN_SEX_COD]] |Sexe du Bénéficiaire |
 |  | [[AGE_BEN_SNDS]] |Tranche d'Age Bénéficiaire au moment des soins |
 |  | [[BEN_QLT_COD]] |Qualité du Bénéficiaire |
-|  | [[BEN_RES_ZEAT]] |ZEAT de Résidence du Bénéficiaire |
+|  | [BEN_RES_ZEAT](ZEAT) |ZEAT de Résidence du Bénéficiaire |
 |  | [[MTM_NAT]] |Modulation du Ticket Modérateur |
 |  | [[BEN_CMU_TOP]] |Top Bénéficiaire CMU-C |
 |  |  | |
@@ -38,10 +38,10 @@
 |  | [[PSE_ACT_CAT]] |Catégorie de l' Exécutant |
 |  | [[PSE_SPE_SNDS]] |Spécialité Médicale PS Exécutant |
 |  | [[PSE_ACT_SNDS]] |Nature d'Activité PS Exécutant |
-|  | [[EXE_INS_ZEAT]] |ZEAT du PS Exécutant |
+|  | [EXE_INS_ZEAT](ZEAT) |ZEAT du PS Exécutant |
 |  | [[PSE_STJ_SNDS]] |Statut Juridique PS Exécutant |
 |  | [[MFT_COD]] |Mode de Fixation des Tarifs Etb Exécutant |
-|  | [[ETE_ZEAT_COD]] |ZEAT d'Implantation Etb Exécutant |
+|  | [ETE_ZEAT_COD](ZEAT) |ZEAT d'Implantation Etb Exécutant |
 |  | [[ETE_TYP_SNDS]] |Type Etb Exécutant |
 |  | [[ETE_CAT_SNDS]] |Catégorie Etb Exécutant |
 |  | [[DDP_SPE_COD]] |Discipline de Prestation Etb Exécutant |
@@ -51,9 +51,9 @@
 |  | [[PSP_ACT_CAT]] |Catégorie du Prescripteur |
 |  | [[PSP_SPE_SNDS]] |Spécialité Médicale PS Exécutant |
 |  | [[PSP_ACT_SNDS]] |Nature d'Activité PS Prescripteur |
-|  | [[PRE_INS_ZEAT]] |ZEAT du PS Prescripteur |
+|  | [PRE_INS_ZEAT](ZEAT) |ZEAT du PS Prescripteur |
 |  | [[PSP_STJ_SNDS]] |Statut Juridique PS Prescripteur |
-|  | [[ETP_ZEAT_COD]] |ZEAT d'Implantation Etb Prescripteur |
+|  | [ETP_ZEAT_COD](ZEAT) |ZEAT d'Implantation Etb Prescripteur |
 |  | [[ETP_CAT_SNDS]] |Catégorie Etb Prescripteur |
 |  |  | |
 | TOP PS5 |  | |
