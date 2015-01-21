@@ -33,21 +33,21 @@ Il contient les variables suivantes:
 | exe_spe | [[spécialité exécutant]] |
 | exe_spe1 | [[regroupement spécialité exécutant]] |
 | exe_stj1 | [[mode d'exercice exécutant]] |
-| l_asu_nat | [[libellé assurance]] |
-| l_ben_qlt | [[libellé qualité du bénéficiaire]] |
-| l_cpam | [[libellé cpam d'affiliation du bénéficiaire]] |
-| l_cpl_cod | [[libellé du complément d'acte]] |
-| l_dpt | [[libellé du département d'affiliation du bénéficiaire]] |
-| l_exe_spe | [[libellé spécialité exécutant]] |
-| l_exe_spe1  | [[libellé regroupement spécialité exécutant]] |
-| l_exe_stj1 | [[libellé mode d'exercice exécutant]] |
-| l_pre_spe | [[libellé spécialité prescripteur]] |
-| l_pre_spe1 | [[libelle regroupement spécialité prescripteur]] |
-| l_pre_stj1 | [[libellé mode d'exercice prescripteur]] |
-| l_prs_nat | [[libellé prestation]] |
-| l_region | [[libellé région d'affiliation du bénéficiaire]] |
-| l_serie | [[libellé de la série Statistique Mensuelle]] |
-| l_top_slm | [[libellé Top Sections Locales Mutualistes]] |
+| l_asu_nat | libellé assurance |
+| l_ben_qlt | libellé qualité du bénéficiaire |
+| l_cpam | libellé cpam d'affiliation du bénéficiaire |
+| l_cpl_cod | libellé du complément d'acte |
+| l_dpt | libellé du département d'affiliation du bénéficiaire |
+| l_exe_spe | libellé spécialité exécutant |
+| l_exe_spe1  | libellé regroupement spécialité exécutant |
+| l_exe_stj1 | libellé mode d'exercice exécutant |
+| l_pre_spe | libellé spécialité prescripteur |
+| l_pre_spe1 | libelle regroupement spécialité prescripteur |
+| l_pre_stj1 | libellé mode d'exercice prescripteur |
+| l_prs_nat | libellé prestation |
+| l_region | libellé région d'affiliation du bénéficiaire |
+| l_serie | libellé de la série Statistique Mensuelle |
+| l_top_slm | libellé Top Sections Locales Mutualistes |
 | pre_spe | [[spécialité prescripteur]] |
 | pre_spe1 | [[regroupement spécialité prescripteur]] |
 | pre_stj1 | [[mode d'exercice prescripteur]] |
