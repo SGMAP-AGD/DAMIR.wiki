@@ -1,0 +1,7 @@
+| asu_nat | l_asu_nat |
+|----|----|
+| 1 | Maladie |
+| 3 | Maternité |
+| 4 | Accident du Travail-Maladie Professionnelle |
+| 5 | Décès |
+| 8 | Invalidité |
