@@ -1,0 +1,1 @@
+Des informations peuvent se trouver [là](http://www.ameli.fr/l-assurance-maladie/statistiques-et-publications/sniiram/finalites-du-sniiram.php)
