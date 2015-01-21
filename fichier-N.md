@@ -1,4 +1,4 @@
-Le fichier N est un fichier issu du DAMIR, il se situe à un niveau agrégé national.
+Le fichier N est un fichier issu du DAMIR et donc de la base [[SNIIRAM]], il se situe à un niveau agrégé national.
 Le fichier N a été mis en ligne sur [data.gouv.fr](https://www.data.gouv.fr/fr/datasets/depenses-d-assurance-maladie-hors-prestations-hospitalieres/) le 16 décembre 2014. 
 
 ***
@@ -9,11 +9,27 @@ Un fichier différent mais un peu plus complet est le [[fichier R]]
 
 *** 
 ## Caractéristiques du dataset
+
+*** Périmètre des données
+Régime Général : 85% des dépenses prises en charge par l'ensemble des régimes d'assurance maladie	
+France métropolitaine+DOM
+	
+Champ des prestations prises en charge par l'assurance maladie concernées par ce jeux de données:	
+Soins de ville	
+Prestations en espèce Maternité	
+Incapacité permanente AT, charge d'expertise, préjudice amiante	
+Assurance Invalidité	
+Assurance Décès	
+
+
 ### Taille
 
  
 ### Variables
-Il contient les variables suivant: 
+Des informations (noms 
+peuvent être trouver sur ce [lien](https://www.data.gouv.fr/s/resources/depenses-d-assurance-maladie-hors-prestations-hospitalieres/community/20141217-155615/descriptif_table_N.xls)
+
+Il contient les variables suivantes: 
 
 * coefficient global
 * dénombrement
