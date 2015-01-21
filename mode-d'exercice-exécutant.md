@@ -1,0 +1,4 @@
+| exe_stj1 | l_exe_stj1 |
+|----|----|
+| 1 | Libéral |
+| 2 | Salarié |
