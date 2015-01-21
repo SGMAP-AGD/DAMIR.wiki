@@ -10,13 +10,15 @@ Comme pour le fichier N, on peut construire un [[fichier R simplifié]]
 *** 
 ## Caractéristiques du dataset
 ### Taille
-70 Go 
+69,1 Go 
 
 ### Format
 Un fichier csv par mois sur la période courant de janvier 2010 à novembre 2014.
  
 ### Variables
-Il contient les variables suivant: 
+Un fichier existe avec la liste et les modalités des variables. On peut le trouver [ici](https://github.com/SGMAP-AGD/DAMIR/blob/master/Fichiers_R/documentation/descriptif_table_R.xls) (cliquer sur raw pour le télécharger)
+
+Il contient les variables suivantes: 
 
 * coefficient global
 * dénombrement
