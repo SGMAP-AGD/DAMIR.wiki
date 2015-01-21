@@ -33,32 +33,33 @@ Des informations peuvent être trouvées sur ce [lien](https://www.data.gouv.fr/
 
 Il contient les variables suivantes: 
 
-* coefficient global
-* dénombrement
-* nature d'assurance
-* complement d'acte
-* dépassement d'honoraires
-* spécialité exécutant
-* [[regroupement spécialité exécutant]]
-* mode d'exercice exécutant
-* libellé assurance
-* libellé du complément d'acte
-* libellé spécialité exécutant
-* libellé regroupement spécialité exécutant
-* libellé mode d'exercice exécutant
-* libellé spécialité prescripteur
-* libelle regroupement spécialité prescripteur
-* libellé mode d'exercice prescripteur
-* libellé prestation
-* libellé de la série Statistique Mensuelle
-* spécialité prescripteur
-* [[regroupement spécialité prescripteur]]
-* mode d'exercice prescripteur
-* prestation
-* base de remboursement
-* région d'affiliation du bénéficiaire
-* montant remboursé
-* taux de remboursement
-* série de la Statistique Mensuelle
-* mois et année des soins
-* mois et année de remboursement
+| variable | [[libellé]] |
+|----|----|
+| act_coe | [[coefficient global]] |
+| act_dnb | [[dénombrement]] |
+| asu_nat | [[nature d'assurance]] |
+| cpl_cod | [[complement d'acte]] |
+| dep_mon | [[dépassement d'honoraires]] |
+| exe_spe | [[spécialité exécutant]] |
+| exe_spe1 | [[regroupement spécialité exécutant]] |
+| exe_stj1 | [[mode d'exercice exécutant]] |
+| l_asu_nat | libellé assurance |
+| l_cpl_cod | libellé du complément d'acte |
+| l_exe_spe | libellé spécialité exécutant |
+| l_exe_spe1  | libellé regroupement spécialité exécutant |
+| l_exe_stj1 | libellé mode d'exercice exécutant |
+| l_pre_spe | libellé spécialité prescripteur |
+| l_pre_spe1 | libelle regroupement spécialité prescripteur |
+| l_pre_stj1 | libellé mode d'exercice prescripteur |
+| l_prs_nat | libellé prestation |
+| l_serie | libellé de la série Statistique Mensuelle |
+| pre_spe | [[spécialité prescripteur]] |
+| pre_spe1 | [[regroupement spécialité prescripteur]] |
+| pre_stj1 | [[mode d'exercice prescripteur]] |
+| prs_nat | [[prestation]] |
+| rec_mon | [[base de remboursement]] |
+| rem_date | [[mois et année de remboursement]] |
+| rem_mon  | [[montant remboursé]] |
+| rem_tau | [[taux de remboursement]] |
+| serie | [[série de la Statistique Mensuelle]] |
+| sns_date | [[mois et année des soins]] |
