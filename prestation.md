@@ -1,3 +1,5 @@
+La prestation est codée dans les fichiers par une variable appelé prs_nat (ou PRS_NAT)
+
 | prs_nat | l_prs_nat |
 |----|----|
 | 1111 | CONSULTATION COTEE C |
