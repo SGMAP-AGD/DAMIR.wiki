@@ -1,0 +1,10 @@
+| ASU_NAT | Libellé Nature d'Assurance |
+|----|----|
+| 10 | MALADIE |
+| 30 | MATERNITE |
+| 40 | AT ET MP |
+| 50 | DECES |
+| 70 | PRESTATIONS SUPPLEMENTAIRES |
+| 80 | INVALIDITE |
+| 90 | PREVENTION MALADIE |
+| 99 | VALEUR INCONNUE |
