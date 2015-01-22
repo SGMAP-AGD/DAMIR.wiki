@@ -1,5 +1,5 @@
 La population protégée correspond à la population couverte par le régime général et les SLM. 
-La source est le RNIAM. 
+La source est le [RNIAM](http://www.cnil.fr/documentation/fichiers-en-fiche/fichier/article/rniam-repertoire-national-interregimes-des-beneficiaires-de-lassurance-maladie/). 
 
 Cela permet de rapporter les consommations à la population. Les fichiers sont donnés au niveau de la CPAM. La population est données par sexe et tranches d'âge. Les tranches d'âge sont plus précise que celles de l'[[OpenDamir]] et compatibles avec elles.
 
