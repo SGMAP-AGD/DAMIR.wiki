@@ -14,6 +14,6 @@ Voici une liste de jeux de données qui peuvent être appariés avec les donnée
 
 * Données sur l’indicateur d’accessibilité potentielle localisée (APL):
    * [Fichier sur DataGouv](https://www.data.gouv.fr/fr/datasets/donnees-sur-lindicateur-daccessibilite-potentielle-localisee-apl/) 
-   * [Fichier mise en forme](https://github.com/SGMAP-AGD/DAMIR/tree/master/fichiers_supplementaires/APL)
+   * [Fichier mis en forme](https://github.com/SGMAP-AGD/DAMIR/tree/master/fichiers_supplementaires/APL)
 
 
