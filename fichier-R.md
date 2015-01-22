@@ -4,7 +4,7 @@ Le fichier N a été présenté pour la première fois lors d'un hackathon le 26
 ***
 ## Origine et Filiation 
 Ce dataset vient d'un exploitation du [[DAMIR]]. 
-C'est une version enrichie du [[fichier N]]. Il contient en plus la qualité du bénéficiaire, la CPAM du bénéficiaire (un peu plus précis que le département), une information sur la caisse (SLM ou non) et ne contient en revanche pas d'information sur la date de remboursement.
+C'est une version enrichie du [[fichier R]]. Il contient en plus la qualité du bénéficiaire, la CPAM du bénéficiaire (un peu plus précis que le département), une information sur la caisse (SLM ou non) et ne contient en revanche pas d'information sur la date de remboursement.
 Comme pour le fichier N, on peut construire un [[fichier R simplifié]]
 
 *** 
