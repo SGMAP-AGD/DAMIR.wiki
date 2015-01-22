@@ -7,3 +7,12 @@ Il y a trois jeu de données différents : [fichier N](fichier N), [fichier R](f
 ## Sujets/groupes de travail
 
 Chacun peut ajouter ses propositions de sujets sur le [framapad](https://lite5.framapad.org/p/cj490HuTrn) de l'événement. 
+
+## Données supplémentaires
+
+Voici une liste de jeux de données qui peuvent être appariés avec les données du DAMIR : 
+
+* Données sur l’indicateur d’accessibilité potentielle localisée (APL) : 
+   * [Fichier mise en forme](https://github.com/SGMAP-AGD/DAMIR/tree/master/fichiers_supplementaires/APL)
+   * [Fichier sur DataGouv](https://www.data.gouv.fr/fr/datasets/donnees-sur-lindicateur-daccessibilite-potentielle-localisee-apl/)
+
