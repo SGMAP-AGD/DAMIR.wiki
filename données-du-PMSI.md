@@ -16,10 +16,10 @@ En complément, sont fournies les tables suivantes :
 * Correspondances entre le code géographique, la code commune, la population avec le code département et région ainsi que le libellé de la commune pour les données 2013.
 
 L’ensemble des fichiers sont au format CSV :
-mco_finess_racine_cg_2011.csv
-mco_finess_racine_cg_2012.csv
-mco_finess_racine_cg_2013.csv
-libelle_finess.csv
-libelle_racine_v11e.csv
-regroupement_racine_v11e.csv
-corresp_codegeo_codecom_pop.csv
+* mco_finess_racine_cg_2011.csv
+* mco_finess_racine_cg_2012.csv
+* mco_finess_racine_cg_2013.csv
+* libelle_finess.csv
+* libelle_racine_v11e.csv
+* regroupement_racine_v11e.csv
+* corresp_codegeo_codecom_pop.csv
