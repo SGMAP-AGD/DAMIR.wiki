@@ -12,10 +12,14 @@ Chacun peut ajouter ses propositions de sujets sur le [framapad](https://lite5.f
 
 Voici une liste de jeux de données qui peuvent être appariés avec les données du DAMIR: 
 
-* [Fichiers de population protégées](popultation protégée)
+* [Fichiers de population protégées](popultation protégée). 
 
 * Données sur l’indicateur d’accessibilité potentielle localisée (APL):
    * [Fichier sur DataGouv](https://www.data.gouv.fr/fr/datasets/donnees-sur-lindicateur-daccessibilite-potentielle-localisee-apl/) 
    * [Fichier mis en forme](https://github.com/SGMAP-AGD/DAMIR/tree/master/fichiers_supplementaires/APL)
+
 * Le [Répertoire partagé des Professionnels de Santé](https://github.com/SGMAP-AGD/DAMIR/tree/master/fichiers_supplementaires/rpps) contient les effectifs des médecins par spécialité, région d'inscription et mode d'exercice au 1er janvier 2013 et au 1er janvier 2014
+
+* Les [[données du PMSI]] fournies par l'ATIH.
+
 
