@@ -19,7 +19,7 @@ Un fichier existe avec la liste et les modalités des variables. On peut le trou
 Il contient les variables suivantes: 
 
 
-|  | [[Variable]] |Libellé |
+|  | Variable |Libellé |
 |----|----|----|
 |  |  | |
 | PERIODE DE TRAITEMENT |  | |
