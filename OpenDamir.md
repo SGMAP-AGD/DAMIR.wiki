@@ -11,7 +11,7 @@ Ce dataset vient d'un exploitation du [[DAMIR]].
 Les fichiers compressés par année font autours de 50 Go. Décompressé, le total sur 6 ans de 2009 à 2014 fait un peu plus de 200 Go.
 
 ### Format
-Un fichier csv par an sur la période courant de janvier 2010 à novembre 2014.
+Un fichier csv par an sur la période courant de 2009 à 2014.
  
 ### Variables
 Un fichier existe avec la liste et les modalités des variables. On peut le trouver [ici](https://github.com/SGMAP-AGD/DAMIR/blob/master/OpenDamir/documentation/Lexique%20open-DAMIR.xls) (cliquer sur raw pour le télécharger)
