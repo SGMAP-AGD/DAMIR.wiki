@@ -22,4 +22,6 @@ Voici une liste de jeux de données qui peuvent être appariés avec les donnée
 
 * Les [[données du PMSI]] fournies par l'ATIH.
 
+* Limites administratives des départements
+
 
