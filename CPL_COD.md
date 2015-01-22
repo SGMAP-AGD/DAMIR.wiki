@@ -1,0 +1,6 @@
+| CPL_COD | Libellé Complément d'Acte |
+|----|----|
+| 0 | SANS MAJORATION |
+| 1 | MAJORATION DE NUIT |
+| 2 | MAJORATION DE DIMANCHE ET JOUR FERIE |
+| 3 | MAJORATION D URGENCE |
