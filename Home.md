@@ -1,4 +1,4 @@
-Bienvenue sur le Wiki des données DAMIR.
+Bienvenue sur le Wiki des données [[DAMIR]].
 
 Les données DAMIR sont ici entendues comme les données ouvertes construites à partir du [datamart DAMIR](datamart DAMIR). 
 
