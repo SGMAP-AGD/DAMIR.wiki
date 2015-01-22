@@ -1,3 +1,24 @@
+Le fichier OpenDamir est un fichier issu du DAMIR, il contient un grand nombre de variables. Les âges et les localisations sont regroupées afin de limiter le risque de ré-idnetification.
+Le fichier OpenDamir a été présenté pour la première fois lors d'un hackathon le 26 janvier 2015. 
+
+***
+## Origine et Filiation 
+Ce dataset vient d'un exploitation du [[DAMIR]]. 
+
+*** 
+## Caractéristiques du dataset
+### Taille
+Les fichiers compressés par année font autours de 50 Go. Décompressé, le total sur 6 ans de 2009 à 2014 fait un peu plus de 200 Go.
+
+### Format
+Un fichier csv par an sur la période courant de janvier 2010 à novembre 2014.
+ 
+### Variables
+Un fichier existe avec la liste et les modalités des variables. On peut le trouver [ici](https://github.com/SGMAP-AGD/DAMIR/blob/master/OpenDamir/documentation/Lexique%20open-DAMIR.xls) (cliquer sur raw pour le télécharger)
+
+Il contient les variables suivantes: 
+
+
 |  | [[Variable]] |Libellé |
 |----|----|----|
 |  |  | |
