@@ -1,0 +1,6 @@
+| PSE_STJ_SNDS | Libellé Statut Juridique PS Exécutant |
+|----|----|
+| 1 | PROFESSIONS LIBERALES |
+| 2 | PRATICIENS EXERCANT A TITRE SALARIE |
+| 8 | PRATICIENS FICTIFS |
+| 9 | VALEUR INCONNUE |
