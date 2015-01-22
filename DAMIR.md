@@ -1,5 +1,7 @@
 Le DAMIR est un jeu de données issu du [[SNIIRAM]].
 
+Il concerne par exemple 7 083 250 825 actes pour l'année 2009.
+
 Les informations contenues dans ce jeu de données concernent les trois parties d'un acte médical : patient, médecin et assureur. 
 
 Les actes sont décrits par la nature de la [[prestation]], la [nature de l'assurance](ASU_NAT), [complément d'acte](CPL_COD). Ils sont associés à un [[remboursement]].
