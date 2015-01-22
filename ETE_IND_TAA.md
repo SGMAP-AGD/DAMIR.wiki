@@ -1,0 +1,7 @@
+| ETE_IND_TAA | Libellé Indicateur TAA Privé/Public |
+|----|----|
+| 0 | HORS TAA |
+| 1 | TAA PUBLIQUE |
+| 2 | TAA PRIVE |
+| 8 | NON TRANSMIS |
+| 9 | VALEUR INCONNUE |
