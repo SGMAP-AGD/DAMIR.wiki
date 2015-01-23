@@ -4,6 +4,6 @@ On peut ou bien conserver les libellés ou bien conserver les modalités et asso
 Dans le second cas, la base qui fait au départ 69,1 Go produit un csv qui fait 16,1 Go.
 On trouvera un code qui peut générer ces bases [ici](https://github.com/SGMAP-AGD/DAMIR/blob/master/Fichiers_R/nettoyage_fichier_r.py)
 
-On simplifie aussi en gardant uniquement les information les plus primaires possibles. On supprime donc du fichier initial les information sur le département et la région que l'on peut aisément retrouver à partir du code de la CPAM. Les fichier prennent alors encore un peu moins de place pour un ensemble de csv de 13,5 Go
+On simplifie aussi en gardant uniquement les information les plus primaires possibles. On supprime donc du fichier initial les information sur le département et la région que l'on peut aisément retrouver à partir du code de la CPAM. Les fichier prennent alors encore un peu moins de place pour un ensemble de csv de 13,5 Go.
 
 Une autre simplification pourrait venir des variables "regroupement de spécialité de professionels de santé".
