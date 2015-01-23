@@ -1,3 +1,6 @@
+Cette variable n'est pas simplement une précision de [[PSE_ACT_CAT]] car cette dernière apporte une autre information par exemple dans le cas d'un auxilaire médical salarié d'un médecin.
+
+
 | PSE_ACT_SNDS | Libellé Nature d'Activité PS Exécutant |
 |----|----|
 | 0 | NON RENSEIGNE |
