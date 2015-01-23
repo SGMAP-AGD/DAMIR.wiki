@@ -32,7 +32,7 @@ Il contient les variables suivantes:
 |  | [[ATT_NAT]] |Nature de l'Accident du Travail |
 |  | [[CPT_ENV_TYP]] |Type d'Enveloppe |
 |  | [[CPL_COD]] |Complément d'Acte |
-|  | [[EXO_MTF]] |Motif d'Exonération du Ticket Modérateur |
+|  | [[EXO_MTF]] |Motif d'Exonération du [[Ticket Modérateur]] |
 |  | [[PRS_REM_TAU]] |Taux de Remboursement |
 |  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
 |  | [[PRS_FJH_TYP]] |Type de Prise en Charge Forfait Journalier |
@@ -53,7 +53,7 @@ Il contient les variables suivantes:
 |  | [[AGE_BEN_SNDS]] |Tranche d'Age Bénéficiaire au moment des soins |
 |  | [[BEN_QLT_COD]] |Qualité du Bénéficiaire |
 |  | [BEN_RES_ZEAT](ZEAT) |[[ZEAT]] de Résidence du Bénéficiaire |
-|  | [[MTM_NAT]] |Modulation du Ticket Modérateur |
+|  | [[MTM_NAT]] |Modulation du [[Ticket Modérateur]] |
 |  | [[BEN_CMU_TOP]] |Top Bénéficiaire CMU-C |
 |  |  | |
 | EXECUTANT |  | |
