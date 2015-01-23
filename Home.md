@@ -4,7 +4,7 @@ Les données DAMIR sont ici entendues comme les données ouvertes par la CNAMTS 
 
 Il y a trois jeu de données différents : [fichier N](fichier N), [fichier R](fichier R) et un fichier appelé [OpenDamir](OpenDamir). 
 
-## Pour le hackathon
+## Pour le [[hackathon]]
 
 #### Sujets/groupes de travail
 
