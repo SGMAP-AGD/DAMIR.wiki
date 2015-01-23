@@ -8,7 +8,16 @@ Les commandes utiles sont:
 * `\?` : liste des fonction
 * `\h ` + nom de la fonction : aide sur la fonction.
 
-pour lire une table (le début), on peut faire : 
-`select * from n2009 limit 10;`
+Voir la liste des tables : 
+
+    \d
+
+Voir le schéma d'une table : 
+
+    \d r201001
+
+Voir les 10 premières lignes : 
+
+    select * from r201001 limit 10;
 
 pour copier en csv, il faut utiliser la commande `COPY`
