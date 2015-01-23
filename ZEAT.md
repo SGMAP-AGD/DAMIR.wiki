@@ -1,3 +1,5 @@
+Les ZEAT sont des groupes de régions. Pour en savoir plus, voir [Wikipedia](Zone d'études et d'aménagement du territoire)
+
 | ZEAT | Libellé ZEAT |
 |----|----|
 | 0 | Inconnu |
