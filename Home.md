@@ -12,6 +12,12 @@ Il y a trois jeu de données différents : [fichier N](fichier N), [fichier R](f
 
 Chacun peut ajouter ses propositions de sujets sur le [framapad](https://lite5.framapad.org/p/cj490HuTrn) de l'événement. 
 
+#### Accès aux données
+
+Les données sont stockées sur un serveur dans une base [PostgreSQL](https://fr.wikipedia.org/wiki/PostgreSQL). 
+
+* [Quelques commandes pour se connecter au serveur](serveur_du_hackathon)
+
 #### Données supplémentaires
 
 Voici une liste de jeux de données qui peuvent être appariés avec les données du DAMIR: 
