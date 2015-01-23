@@ -17,7 +17,7 @@ On voit par exemple qu'il y a une table qui s'appelle r201001. On peut voir son 
 
     \d r201001
 
-On peut aussi voir 10 premières lignes de la table `r201001` : 
+On peut aussi ( et c'est conseillé) voir 10 premières lignes de la table `r201001` : 
 
     SELECT * FROM r201001 LIMIT 10;
 
