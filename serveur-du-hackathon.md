@@ -37,5 +37,7 @@ On peut faire la même chose et l'exporter en CSV :
 
     \COPY (SELECT region, SUM(rem_mon) from r201001 group by region) TO /home/damir/group_by_region.csv CSV;
 
+Récupérer la liste des tables qui commencent par n : 
 
+    select table_name from information_schema.tables where table_schema like 'public' and table_name like 'n%' ;
 
