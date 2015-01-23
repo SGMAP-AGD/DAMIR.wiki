@@ -12,7 +12,7 @@ Voir la liste des tables :
 
     \d
 
-Voir le schéma d'une table : 
+Pour voir le schéma d'une table, on peut taper `d nom_de_la_table` : 
 
     \d r201001
 
