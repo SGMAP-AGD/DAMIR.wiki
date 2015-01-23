@@ -79,7 +79,7 @@ Il contient les variables suivantes:
 |  | [[ETP_CAT_SNDS]] |Catégorie Etb Prescripteur |
 |  |  | |
 | TOP PS5 |  | |
-|  | [[TOP_PS5_TRG]] |Top Périmètre hors CMU C et prestations pour information |
+|  | [[TOP_PS5_TRG]] |Top Périmètre hors [[CMU C]] et prestations pour information |
 |  |  | |
 | INDICATEURS |  | |
 |  | [[FLT_ACT_COG]] |Coefficient Global de la Prestation Préfiltré |
