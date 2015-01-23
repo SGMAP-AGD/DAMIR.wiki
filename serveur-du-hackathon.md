@@ -25,3 +25,17 @@ On peut exporter une sélection en CSV à l'aide de la commance `\COPY` :
 
     \COPY (SELECT * FROM r201001 LIMIT 10) TO /home/damir/test.csv WITH CSV;
 
+On peut faire la somme de la variable montant remboursé (`rem_mon`) : 
+
+    SELECT SUM(rem_mon) FROM r201001;
+
+On peut aussi faire la somme de cette même variable par région : 
+
+    SELECT region, SUM(rem_mon) from r201001 group by region;
+
+On peut faire la même chose et l'exporter en CSV : 
+
+    \COPY (SELECT region, SUM(rem_mon) from r201001 group by region) TO /home/damir/group_by_region.csv CSV;
+
+
+
