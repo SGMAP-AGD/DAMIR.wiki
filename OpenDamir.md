@@ -82,12 +82,12 @@ Il contient les variables suivantes:
 |  | [[TOP_PS5_TRG]] |Top Périmètre hors [[CMU C]] et prestations pour information |
 |  |  | |
 | INDICATEURS |  | |
-|  | [[FLT_ACT_COG]] |Coefficient Global de la [[Prestation Préfiltré]] |
-|  | [[FLT_ACT_NBR]] |Dénombrement de la [[Prestation Préfiltré]] |
-|  | [[FLT_ACT_QTE]] |Quantité de la [[Prestation Préfiltrée]] |
-|  | [[FLT_DEP_MNT]] |Montant du Dépassement de la [[Prestation Préfiltré]] |
-|  | [[FLT_PAI_MNT]] |Montant de la Dépense de la [[Prestation Préfiltrée]] |
-|  | [[FLT_REM_MNT]] |Montant Versé/Remboursé [Préfiltré](Prestation Préfiltrée) |
+|  | [[FLT_ACT_COG]] |Coefficient Global de la Prestation [[Préfiltré]] |
+|  | [[FLT_ACT_NBR]] |Dénombrement de la Prestation [[Préfiltré]] |
+|  | [[FLT_ACT_QTE]] |Quantité de la Prestation [[Préfiltrée]] |
+|  | [[FLT_DEP_MNT]] |Montant du Dépassement de la Prestation [[Préfiltré]] |
+|  | [[FLT_PAI_MNT]] |Montant de la Dépense de la Prestation [[Préfiltré]] |
+|  | [[FLT_REM_MNT]] |Montant Versé/Remboursé [[Préfiltré]] |
 |  | [[PRS_ACT_COG]] |Coefficient Global |
 |  | [[PRS_ACT_NBR]] |Dénombrement |
 |  | [[PRS_ACT_QTE]] |Quantité |
