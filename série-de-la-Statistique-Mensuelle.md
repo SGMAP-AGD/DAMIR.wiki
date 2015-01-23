@@ -1,3 +1,5 @@
+Il semble qu'on n'ait pas tous les libéllés ici. A vérifier.
+
 | serie | l_serie |
 |----|----|
 | 111111 | C Omnipraticiens |
