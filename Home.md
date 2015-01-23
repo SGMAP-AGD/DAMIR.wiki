@@ -1,14 +1,16 @@
-Bienvenue sur le Wiki des données [[DAMIR]].
+# Bienvenue sur le Wiki des données DAMIR.
 
-Les données DAMIR sont ici entendues comme les données ouvertes construites à partir du [datamart DAMIR](datamart DAMIR). 
+Les données DAMIR sont ici entendues comme les données ouvertes par la CNAMTS et élaborées à partir du datamart DAMIR. On trouvera plus d'information générale sur ce datamart sur [cette page](DAMIR)
 
-Il y a trois jeu de données différents : [fichier N](fichier N), [fichier R](fichier R) et un fichier appelé [OpenDamir](OpenDamir).
+Il y a trois jeu de données différents : [fichier N](fichier N), [fichier R](fichier R) et un fichier appelé [OpenDamir](OpenDamir). 
 
-## Sujets/groupes de travail
+## Pour le hackathon
+
+#### Sujets/groupes de travail
 
 Chacun peut ajouter ses propositions de sujets sur le [framapad](https://lite5.framapad.org/p/cj490HuTrn) de l'événement. 
 
-## Données supplémentaires
+#### Données supplémentaires
 
 Voici une liste de jeux de données qui peuvent être appariés avec les données du DAMIR: 
 
