@@ -1,6 +1,6 @@
 ## Se connecter à la base PostgreSQL
 
-On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, il suffit d'ouvrir un terminal. Sur Windows, il faut utiliser Putty  : 
+On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, il suffit d'ouvrir un terminal. Sur Windows, il faut utiliser [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) : 
 
     psql -h 192.168.1.200 -d damir -U username -w password
 
