@@ -1,3 +1,5 @@
+Les modalités 41, 43 et 45 topent en fait le cas d'un bénéficiaire souffrant d'une maladie exonérante, mais pour des soins sans rapport avec cette pathologie donc l'exonération ne s'applique pas. Le taux de remboursement n'est pas toujours 100.
+
 | EXO_MTF | Libellé Motif d'Exonération du Ticket Modérateur |
 |----|----|
 | 0 | SANS OBJET |
