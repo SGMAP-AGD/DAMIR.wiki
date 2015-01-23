@@ -1,8 +1,14 @@
-## Requêter à la base PostgreSQL
+## Base PostgreSQL
+
+### Se connecter
 
 On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, il suffit d'ouvrir un terminal. Sur Windows, il faut utiliser [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) : 
 
-    psql -h 192.168.1.200 -d damir -U username -w password
+    psql -h 192.168.1.200 -d damir -U username
+
+Il faut ensuite rentrer le mot de passe. 
+
+### Faire des requêtes
 
 Les commandes utiles sont:
 * `\d` : liste des tables
@@ -36,6 +42,8 @@ On peut aussi faire la somme de cette même variable par région :
 On peut faire la même chose et l'exporter en CSV : 
 
     \COPY (SELECT region, SUM(rem_mon) from r201001 group by region) TO /home/damir/group_by_region.csv CSV;
+
+### Pour aller plus loin
 
 Récupérer la liste des tables qui commencent par n : 
 
