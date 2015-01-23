@@ -1,0 +1,3 @@
+La tarification à l'activité (TAA) est un mode de financement des établissements de santé français issu de la réforme hospitalière du plan Hôpital 2007, qui vise à médicaliser le financement tout en équilibrant l'allocation des ressources financières et en responsabilisant les acteurs de santé.
+
+[Wikipedia : Tarification à l'activité](http://fr.wikipedia.org/wiki/Tarification_%C3%A0_l%27activit%C3%A9)
