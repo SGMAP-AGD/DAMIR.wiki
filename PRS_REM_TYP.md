@@ -1,6 +1,6 @@
 Cette variable permet de distinguer ce qui relève du Régime de Base (0,1) de ce qui relève de la CMU c, des compléments Alsace Moselle, etc.
 
-En cas de somme sur cette variable, on sera vigilent sur le filtre par type de [prestation](Prestation Préfiltrée).
+Cette variable joue une rôle clé en cas de somme de montants ou de quantités car, on doit croiser sur elle pour éviter les doubles-comptes ([voir cette page](Préfiltré)).
 
 | PRS_REM_TYP | Libellé Type de Remboursement |
 |----|----|
