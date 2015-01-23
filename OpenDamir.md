@@ -84,7 +84,7 @@ Il contient les variables suivantes:
 | INDICATEURS |  | |
 |  | [[FLT_ACT_COG]] |Coefficient Global de la Prestation [[Préfiltré]] |
 |  | [[FLT_ACT_NBR]] |Dénombrement de la Prestation [[Préfiltré]] |
-|  | [[FLT_ACT_QTE]] |Quantité de la Prestation [[Préfiltrée]] |
+|  | [[FLT_ACT_QTE]] |Quantité de la Prestation [Préfiltrée](Préfiltré) |
 |  | [[FLT_DEP_MNT]] |Montant du Dépassement de la Prestation [[Préfiltré]] |
 |  | [[FLT_PAI_MNT]] |Montant de la Dépense de la Prestation [[Préfiltré]] |
 |  | [[FLT_REM_MNT]] |Montant Versé/Remboursé [[Préfiltré]] |
