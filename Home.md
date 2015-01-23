@@ -24,6 +24,6 @@ Voici une liste de jeux de données qui peuvent être appariés avec les donnée
 
 * Les [[données du PMSI]] fournies par l'ATIH.
 
-* Limites administratives des départements
+* Les [limites administratives des départements](https://www.data.gouv.fr/fr/datasets/limites-administratives-francaises-issues-d-openstreetmap/) pour faire de la cartographie.
 
 
