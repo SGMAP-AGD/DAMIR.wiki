@@ -1,4 +1,4 @@
-## Se connecter à la base PostgreSQL
+## Requêter à la base PostgreSQL
 
 On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, il suffit d'ouvrir un terminal. Sur Windows, il faut utiliser [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) : 
 
