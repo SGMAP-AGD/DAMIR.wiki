@@ -36,7 +36,7 @@ Il contient les variables suivantes:
 |  | [[PRS_REM_TAU]] |Taux de Remboursement |
 |  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
 |  | [[PRS_FJH_TYP]] |Type de Prise en Charge Forfait Journalier |
-|  | [[ETE_IND_TAA]](TAA) |Indicateur [[TAA]] Privé/Public |
+|  | [[ETE_IND_TAA]] |Indicateur [[TAA]] Privé/Public |
 |  | [[PRS_PDS_QCP]] |Code Qualificatif Parcours de Soins (sortie) |
 |  | [[DRG_AFF_NAT]] |Nature du Destinataire de Règlement affiné |
 |  | [[PRS_REM_TYP]] |Type de Remboursement |
