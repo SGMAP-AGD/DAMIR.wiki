@@ -3,6 +3,10 @@ Sur windows, putty est ton ami. Sur Linux ou Mac, il suffit d'ouvrir un terminal
 
 Sur le serveur on peut utiliser shell postgres en tapant `psql`. 
 
+On peut se connecter au serveur grâce à la commande `psql`. Sur Linux,  : 
+
+    psql -h 192.168.1.200 -d damir -u username -w password
+
 Les commandes utiles sont:
 * `\d` : liste des tables
 * `\?` : liste des fonction
