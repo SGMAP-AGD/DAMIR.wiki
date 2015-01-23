@@ -22,7 +22,11 @@ Les données sont stockées sur un serveur dans une base [PostgreSQL](https://fr
 
 Voici une liste de jeux de données qui peuvent être appariés avec les données du DAMIR: 
 
-* [Fichiers de population protégées](popultation protégée). 
+* Données démographiques:
+   * [Population par an](population par an)
+   * [Categories professionelles et situations administratives](structure population)
+
+* [Fichiers de population protégées](popultation protégée)
 
 * Données sur l’indicateur d’accessibilité potentielle localisée (APL):
    * [Fichier sur DataGouv](https://www.data.gouv.fr/fr/datasets/donnees-sur-lindicateur-daccessibilite-potentielle-localisee-apl/) 
@@ -33,5 +37,4 @@ Voici une liste de jeux de données qui peuvent être appariés avec les donnée
 * Les [[données du PMSI]] fournies par l'ATIH.
 
 * Les [limites administratives des départements](https://www.data.gouv.fr/fr/datasets/limites-administratives-francaises-issues-d-openstreetmap/) pour faire de la cartographie.
-
 
