@@ -1,0 +1,3 @@
+En France, le ticket modérateur est la partie des dépenses de santé qui reste à la charge du patient après le remboursement de l'assurance maladie, avant déduction des participations, franchises médicales ou forfait hospitalier à la charge de l'assuré. On parle également de "quote-part personnelle" ou d' "intervention personnelle".
+
+[Wikipedia : Ticket modérateur](http://fr.wikipedia.org/wiki/Ticket_mod%C3%A9rateur)
