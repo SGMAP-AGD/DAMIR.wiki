@@ -42,7 +42,7 @@ Il contient les variables suivantes:
 |  | [[PRS_REM_TYP]] |Type de Remboursement |
 |  |  | |
 | ORGANISME |  | |
-|  | [ORG_CLE_ZEAT](ZEAT) |ZEAT de l'Organisme de Liquidation |
+|  | [ORG_CLE_ZEAT](ZEAT) |[ZEAT](https://fr.wikipedia.org/wiki/Zone_d%27%C3%A9tudes_et_d%27am%C3%A9nagement_du_territoire) de l'Organisme de Liquidation |
 |  |  | |
 | PERIODE |  | |
 |  | [[SOI_ANN]] |Année de Soins |
