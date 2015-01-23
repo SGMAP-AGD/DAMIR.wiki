@@ -1,23 +1,26 @@
 On accède au serveur par un clé SSH.
-Sur windows, putty est ton ami.
+Sur windows, putty est ton ami. Sur Linux ou Mac, il suffit d'ouvrir un terminal. 
 
-Sur le serveur on peut utiliser shell postgres en tapant psql. 
+Sur le serveur on peut utiliser shell postgres en tapant `psql`. 
 
 Les commandes utiles sont:
 * `\d` : liste des tables
 * `\?` : liste des fonction
 * `\h ` + nom de la fonction : aide sur la fonction.
 
-Voir la liste des tables : 
+On peut voir la liste des tables : 
 
     \d
 
-Pour voir le schéma d'une table, on peut taper `d nom_de_la_table` : 
+On voit par exemple qu'il y a une table qui s'appelle r201001. On peut voir son schéma grâce à la commande `\d` : 
 
     \d r201001
 
-Voir les 10 premières lignes : 
+On peut aussi voir 10 premières lignes de la table `r201001` : 
 
-    select * from r201001 limit 10;
+    SELECT * FROM r201001 LIMIT 10;
 
-pour copier en csv, il faut utiliser la commande `COPY`
+On peut exporter une sélection en CSV à l'aide de la commance `\COPY` : 
+
+    \COPY (SELECT * FROM r201001 LIMIT 10) TO /home/damir/test.csv WITH CSV;
+
