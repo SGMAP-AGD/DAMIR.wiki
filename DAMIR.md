@@ -1,8 +1,31 @@
 Le DAMIR est un jeu de données issu du [[SNIIRAM]].
 
-Les informations contenues dans ce jeu de données concernent les trois parties d'un acte médical : patient, médecin et assureur. 
+Les informations contenues dans ce jeu de données concernent les trois parties d'un acte médical : patient, professionnel de santé et assureur. 
+
+## actes
 
 Les actes sont décrits par la nature de la [[prestation]], la [nature de l'assurance](ASU_NAT), [complément d'acte](CPL_COD). Ils sont associés à un [[remboursement]].
 
+## patients
+
 Le patient tel qu'on l'imagine est en fait le bénéficiaire de l'acte. Il peut ne pas être l'assuré correspondant à l'acte par exemple s'il est le conjoint ou bien l'enfant de l'assuré. 
 La personne remboursée peut aussi ne pas être l'assuré. Il peut par exemple s'agir de son conjoint ou d'une personne morale. La variable [[DRG_AFF_NAT]] porte cette information. 
+
+## professionnel de santé
+
+Il y en fait deux professionnels de santé qui peuvent intervenir dans un acte médical. L'executant, celui qui réalise l'acte et le prescripteur qui le prescrit. La délivrance d'un médicament par exemple est executé par un pharmacien et préscrite par un médecin.
+Le professionnel de santé est décrit pas sa catégorie, son statut juridique et sa localisation.
+
+Il faut avoir aussi en tête que le professionnel de santé peut être un établissement. Dans ce cas, on a des informations sur 
+* le type d'établissement (public, lucratif, non lucratif)
+* la catégorie d'établissement (centre hospitalier, établissement de lutte contre l'alcoolisme), urgence, transfusion sanguine, etc.)
+* le mode de fixation des tarifs (dotation globale, EHPAD, etc)
+* la qualité du séjour (interne, externe, domicile)
+* Discipline de prestation: médecine générale, dialyse, etc.
+* Tarification à l'activité
+
+
+
+
+
+
