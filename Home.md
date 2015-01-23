@@ -16,7 +16,7 @@ Chacun peut ajouter ses propositions de sujets sur le [framapad](https://lite5.f
 
 Les données sont stockées sur un serveur dans une base [PostgreSQL](https://fr.wikipedia.org/wiki/PostgreSQL). 
 
-* [Quelques commandes pour se connecter au serveur](serveur_du_hackathon)
+* [Quelques commandes pour se connecter au serveur](serveur du hackathon)
 
 #### Données supplémentaires
 
