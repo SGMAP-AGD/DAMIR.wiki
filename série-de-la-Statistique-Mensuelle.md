@@ -1,4 +1,4 @@
-Il semble qu'on n'ait pas tous les libéllés ici. A vérifier.
+144 modalités. Il semble qu'on n'ait pas tous les libéllés ici. A vérifier.
 
 | serie | l_serie |
 |----|----|
