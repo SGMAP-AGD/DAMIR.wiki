@@ -1,3 +1,6 @@
+Cette variable permet de distinguer ce qui relève du Régime de Base (0,1) de ce qui relève de la CMU c, des compléments Alsace Moselle, etc.
+
+
 | PRS_REM_TYP | Libellé Type de Remboursement |
 |----|----|
 | 0 | PRESTATION DE REFERENCE |
