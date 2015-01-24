@@ -24,8 +24,9 @@ Les informations sur le remboursement (voir plus loin) peuvent aussi donner des 
 
 ## Professionnel de santé
 
-Il y en fait deux professionnels de santé qui peuvent intervenir dans un acte médical. L’exécutant, celui qui réalise l'acte et le prescripteur qui le prescrit. La délivrance d'un médicament par exemple est exécute par un pharmacien et prescrite par un médecin.
-Le professionnel de santé est décrit pas sa catégorie, son statut juridique et sa localisation.
+Il y en fait deux professionnels de santé qui peuvent intervenir dans un acte médical. Il y a toujours un exécutant, qui réalise l'acte et parfois (souvent) un prescripteur qui le prescrit. La délivrance d'un médicament par exemple est exécute par un pharmacien et prescrite par un médecin.
+
+Le professionnel de santé est décrit pas sa [catégorie](PSE_ACT_CAT), son [statut juridique](PSE_STJ_SNDS) et sa localisation.
 
 Il faut avoir aussi en tête que le professionnel de santé peut être un établissement. Dans ce cas, on a des informations sur 
 * le type d'établissement (public, lucratif, non lucratif)
