@@ -82,7 +82,7 @@ Il contient les variables suivantes:
 |  | [[ETP_CAT_SNDS]] |Catégorie Etb Prescripteur |
 |  |  | |
 | TOP PS5 |  | |
-|  | [[TOP_PS5_TRG]] |Top Périmètre hors [[CMU C]], complément Alsace Moselle et Prévention |
+|  | [[TOP_PS5_TRG]] |Top Périmètre hors [[CMU C]], Complément Alsace Moselle et Prévention |
 |  |  | |
 | INDICATEURS |  | |
 |  | [[FLT_ACT_COG]] |Coefficient Global de la Prestation [[Préfiltré]] |
