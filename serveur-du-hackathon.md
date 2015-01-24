@@ -66,3 +66,7 @@ Sélectionner 1000 lignes au hasard dans r_201001:
 Faire une jointure entre un table r et la table cpam:
 
     SELECT r.* ,c.dpt ,c.region ,c.l_dpt ,c.l_region FROM r_201001 r JOIN cpam c on r.cpam = c.cpam LIMIT 10;
+
+Faire une vue de r_full avec moins de variables et donc un fichier plus léger et facile à manipuler, on peut faire:
+
+    SELECT SUM(rem_mon), SUM(rec_mon), SUM(dep_mon), SUM(act_dnb), SUM(act_coe), asu_nat, ben_qlt, cpam, cpl_cod, dep_mon, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, rem_tau, serie FROM r_full GROUP BY asu_nat, ben_qlt, cpam, cpl_cod, dep_mon, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, rem_tau, serie, sns_date LIMIT 10000)
