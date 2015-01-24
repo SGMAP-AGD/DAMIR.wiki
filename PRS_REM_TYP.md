@@ -1,6 +1,8 @@
-Cette variable permet de distinguer ce qui relève du Régime de Base (0,1) de ce qui relève de la CMU c, des compléments Alsace Moselle, etc.
+Cette variable est utile si l'on souhaite travailler sur la CMU_C ou les compléments (Alsace Moselle, Prévention).
 
-Cette variable joue une rôle clé en cas de somme de montants ou de quantités car, on doit croiser sur elle pour éviter les doubles-comptes ([voir cette page](Préfiltré)).
+Dans ce cas, utiliser les indicateurs non préfiltrés (PRS_) en croisant avec le type de remboursement adapté (CMU_C:5,6).
+
+Pour extraire les montants relevant du Régime de Base et afin d'éviter les doubles comptes, il est nécessaire d'utiliser les indicateurs préfiltrés.([voir cette page](Préfiltré)).
 
 | PRS_REM_TYP | Libellé Type de Remboursement |
 |----|----|
