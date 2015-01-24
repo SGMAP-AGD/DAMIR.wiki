@@ -7,8 +7,8 @@ Ce dataset vient d'un exploitation du [[DAMIR]].
 
 *** 
 ## Caractéristiques du dataset
-### Taille
-Les fichiers compressés par année font autours de 50 Go. Décompressé, le total sur 6 ans de 2009 à 2014 fait un peu plus de 200 Go.
+### Volumétrie
+Les fichiers compressés par année font autours de 7 Go. Décompressé, le total sur 6 ans de 2009 à 2014 fait un peu plus de 200 Go.
 Une année compte environ 220 millions de lignes.
 
 ### Format
