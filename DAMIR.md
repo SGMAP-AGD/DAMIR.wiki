@@ -20,7 +20,7 @@ Les informations sur le remboursement (voir plus loin) peuvent aussi donner des 
  Il peut ne pas être **l'assuré** correspondant à l'acte par exemple s'il est le conjoint ou bien l'enfant de l'assuré. Le lien entre le bénéficiaire et l'assuré est marqué par ce qu'on appelle la [qualité du bénéficiaire](BEN_QLT_COD). 
 Les informations sur le remboursement (voir plus loin) peuvent aussi donner des informations sur l'assuré.
 
-**La personne remboursée** peut aussi ne pas être l'assuré. Il peut par exemple s'agir de son conjoint ou d'une personne morale. [Une des variables](DRG_AFF_NAT) porte cette information. 
+**La personne remboursée** peut aussi ne pas être l'assuré. Il peut par exemple s'agir de son conjoint ou d'une personne morale. [Une variable](DRG_AFF_NAT) précise qui est le bénéficiaire. 
 
 ## Professionnel de santé
 
