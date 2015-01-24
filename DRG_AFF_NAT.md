@@ -1,4 +1,10 @@
-Il s'agit de la personne remboursée. Il s'agit souvent de l'assuré, parfois d'une personne proche de l'assuré (modalité inférieure à 20). Il peut aussi s'agir d'une entreprise ou d'une mutuelle. Enfin, dans un certain nombre de cas, le remboursement se fait directement au professionnel de santé, il s'agit du tiers payant.
+Il s'agit de la personne remboursée. 
+La personne remboursée peut être: 
+* l'assuré (souvent)
+* une personne proche de l'assuré (modalité inférieure à 20)
+* une entreprise 
+* une mutuelle. 
+* un professionnel de santé, il s'agit du tiers payant.
 
 | DRG_AFF_NAT | Libellé Nature du Destinataire de Règlement Affiné |
 |----|----|
