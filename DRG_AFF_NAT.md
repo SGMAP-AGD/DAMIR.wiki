@@ -6,6 +6,7 @@ La personne remboursée peut être:
 * une mutuelle. 
 * un professionnel de santé, il s'agit du tiers payant.
 
+***
 
 | DRG_AFF_NAT | Libellé Nature du Destinataire de Règlement Affiné |
 |----|----|
