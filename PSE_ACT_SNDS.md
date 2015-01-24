@@ -1,4 +1,13 @@
 Cette variable n'est pas simplement une précision de [[PSE_ACT_CAT]] car cette dernière apporte une autre information par exemple dans le cas d'un auxilaire médical salarié d'un médecin.
+
+* Dans l'exemple d'une infirmière salariée d'un médecin: 
+
+    PSE_ACT_SNDS=24 (infirmier) et PSE_ACT_CAT=01 (médecin)
+* Dans le cas d'une infirmière à son compte
+
+    PSE_ACT_SNDS=24 (infirmier) et PSE_ACT_CAT=6 (infirmier)
+
+
 En revanche, elle est précisée par [[PSE_SPE_SNDS]] lorsque l'exécutant appartient à la catégorie des médecins.
 
 
