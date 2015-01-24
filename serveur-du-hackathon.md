@@ -1,5 +1,11 @@
 ## Base PostgreSQL
 
+### Installer PostgreSQL
+
+Sur Mac OS X, ouvrir un terminal et taper : 
+
+    brew install postgres
+
 ### Se connecter
 
 On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, il suffit d'ouvrir un terminal. Sur Windows, il faut utiliser [Putty](http://www.chiark.greenend.org.uk/~sgtatham/putty/download.html) : 
