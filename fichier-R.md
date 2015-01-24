@@ -10,8 +10,7 @@ Comme pour le fichier N, on peut construire un [[fichier R simplifié]]
 *** 
 ## Caractéristiques du dataset
 ### Volumétrie
-Chaque fichier CSV mensuel a une taille d'environ 1,3 Go et environ 3,5 millions de lignes.
-Au total plus de 200 millions de lignes sur la période 2010/2014. 
+Chaque fichier CSV mensuel a une taille d'environ 1,3 Go et environ 3,5 millions de lignes, ce qui au total fait plus de 200 millions de lignes sur la période 2010/2014. 
 
 ### Format d'origine
 Un fichier CSV par mois sur la période courant de janvier 2010 à novembre 2014.
