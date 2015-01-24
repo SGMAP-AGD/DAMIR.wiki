@@ -62,3 +62,7 @@ Il contient les variables suivantes:
 | serie | [[série de la Statistique Mensuelle]] |
 | sns_date | [[mois et année des soins]] |
 | top_slm | [[Top Sections Locales Mutualistes]] |
+
+
+On peut trouver la liste brute des variables (utiles pour les requêtes SQL) ci-dessous:
+act_coe act_dnb asu_nat ben_qlt cpam cpl_cod dep_mon dpt exe_spe exe_spe1 exe_stj1 l_asu_nat l_ben_qlt l_cpam l_cpl_cod l_dpt l_exe_spe l_exe_spe1 l_exe_stj1 l_pre_spe l_pre_spe1 l_pre_stj1 l_prs_nat l_region l_serie l_top_slm pre_spe pre_spe1 pre_stj1 prs_nat rec_mon region rem_mon rem_tau serie sns_date top_slm
