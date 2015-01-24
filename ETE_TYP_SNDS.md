@@ -1,3 +1,7 @@
+Cette variable donnt le type de l'établissement. Est-il public, lucratif, non lucratif ? 
+
+***
+
 | ETE_TYP_SNDS | Libellé Type Etb Exécutant |
 |----|----|
 | nan | AMBULATOIRE SECTEUR LIBERAL |
