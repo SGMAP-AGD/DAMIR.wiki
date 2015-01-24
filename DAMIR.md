@@ -1,5 +1,7 @@
 Le DAMIR est un jeu de données issu du [[SNIIRAM]].
 
+Il a donnée lieu à plusieurs ouvertures de données : [[fichier N]], [[fichier R]] et [[OpenDamir]]. Ces ouvertures respectent les [[enjeux et contraintes de l'ouverture de données]].
+
 Les informations contenues dans ce jeu de données concernent les trois parties, les trois acteurs du remboursement d'un acte médical : patient, professionnel de santé et assureur. 
 
 ## actes
