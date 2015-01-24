@@ -34,3 +34,5 @@ Voici une liste de jeux de données qui peuvent être appariés avec les donnée
 * Les [limites administratives des départements](https://www.data.gouv.fr/fr/datasets/limites-administratives-francaises-issues-d-openstreetmap/) pour faire de la cartographie.
 
 * [Base des accidents de la route](https://www.data.gouv.fr/fr/datasets/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/)
+
+* [Données météorologiques](https://github.com/SGMAP-AGD/DAMIR/tree/master/fichiers_supplementaires/meteo)
