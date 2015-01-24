@@ -39,7 +39,6 @@ Il contient les variables suivantes:
 |  | [[PRS_REM_TAU]] |Taux de Remboursement |
 |  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
 |  | [[PRS_FJH_TYP]] |Type de Prise en Charge Forfait Journalier |
-|  | [[ETE_IND_TAA]] |Indicateur [[TAA]] Privé/Public |
 |  | [[PRS_PDS_QCP]] |Code Qualificatif Parcours de Soins (sortie) |
 |  | [[DRG_AFF_NAT]] |Nature du Destinataire de Règlement affiné |
 |  | [[PRS_REM_TYP]] |Type de Remboursement |
@@ -65,12 +64,13 @@ Il contient les variables suivantes:
 |  | [[PSE_ACT_SNDS]] |Nature d'Activité Professionnel de Santé Exécutant |
 |  | [EXE_INS_ZEAT](ZEAT) |[[ZEAT]] du Professionnel de Santé Exécutant |
 |  | [[PSE_STJ_SNDS]] |Statut Juridique Professionnel de Santé Exécutant |
-|  | [[MFT_COD]] |Mode de Fixation des Tarifs Etb Exécutant |
 |  | [ETE_ZEAT_COD](ZEAT) |[[ZEAT]] d'Implantation Etb Exécutant |
 |  | [[ETE_TYP_SNDS]] |Type Etb Exécutant |
 |  | [[ETE_CAT_SNDS]] |Catégorie Etb Exécutant |
 |  | [[DDP_SPE_COD]] |Discipline de Prestation Etb Exécutant |
 |  | [[MDT_TYP_COD]] |Mode de Traitement Etb Exécutant |
+|  | [[MFT_COD]] |Mode de Fixation des Tarifs Etb Exécutant |
+|  | [[ETE_IND_TAA]] |Indicateur [[TAA]] Privé/Public |
 |  |  | |
 | PRESCRIPTEUR |  | |
 |  | [[PSP_ACT_CAT]] |Catégorie du Prescripteur |
