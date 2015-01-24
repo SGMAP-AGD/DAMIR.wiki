@@ -12,36 +12,36 @@ Il faut ensuite rentrer le mot de passe.
 
 Les commandes utiles sont:
 * `\d` : liste des tables
-* `\?` : liste des fonction
-* `\h ` + nom de la fonction : aide sur la fonction.
+* `\?` : liste des fonctions propres à psql
+* `\h ` + commande SQL : aide sur la commande
 
 On peut voir la liste des tables : 
 
     \d
 
-On voit par exemple qu'il y a une table qui s'appelle r201001. On peut voir son schéma grâce à la commande `\d` : 
+On voit par exemple qu'il y a une table qui s'appelle r_201001. On peut voir son schéma grâce à la commande `\d` : 
 
-    \d r201001
+    \d r_201001
 
-On peut aussi ( et c'est conseillé) voir 10 premières lignes de la table `r201001` : 
+On peut aussi ( et c'est conseillé) voir 10 premières lignes de la table `r_201001` : 
 
-    SELECT * FROM r201001 LIMIT 10;
+    SELECT * FROM r_201001 LIMIT 10;
 
 On peut exporter une sélection en CSV à l'aide de la commance `\COPY` : 
 
-    \COPY (SELECT * FROM r201001 LIMIT 10) TO /home/damir/test.csv WITH CSV;
+    \COPY (SELECT * FROM r_201001 LIMIT 10) TO /home/damir/test.csv WITH CSV;
 
 On peut faire la somme de la variable montant remboursé (`rem_mon`) : 
 
-    SELECT SUM(rem_mon) FROM r201001;
+    SELECT SUM(rem_mon) FROM r_201001;
 
-On peut aussi faire la somme de cette même variable par région : 
+On peut aussi faire la somme de cette même variable par CPAM : 
 
-    SELECT region, SUM(rem_mon) from r201001 group by region;
+    SELECT cpam, SUM(rem_mon) from r_201001 group by cpam;
 
 On peut faire la même chose et l'exporter en CSV : 
 
-    \COPY (SELECT region, SUM(rem_mon) from r201001 group by region) TO /home/damir/group_by_region.csv CSV;
+    \COPY (SELECT cpam, SUM(rem_mon) from r_201001 group by cpam) TO /home/damir/group_by_cpam.csv WITH CSV;
 
 ### Pour aller plus loin
 
@@ -57,10 +57,12 @@ Sélectionner 1000 lignes au hasard dans r_201001:
 
     select * from r_201001 order by random() limit 1000;
 
-Faire une jointure entre un table r et la table cpam:
+Faire une jointure entre une table r et la table cpam:
 
     SELECT r.* ,c.dpt ,c.region ,c.l_dpt ,c.l_region FROM r_201001 r JOIN cpam c on r.cpam = c.cpam LIMIT 10;
 
-Faire une vue de r_full avec moins de variables et donc un fichier plus léger et facile à manipuler, on peut faire:
+Les tables r_AAAAMM sont aussi regroupées au sein d'une table virtuelle r_full.
 
-    CREATE VIEW r_full_without_top_slm_and_rem_tau AS SELECT SUM(rem_mon) AS rem_mon, SUM(rec_mon) AS rec_mon, SUM(dep_mon) AS dep_mon, SUM(act_dnb) AS act_dnb, SUM(act_coe) AS act_coe, asu_nat, ben_qlt, cpam, cpl_cod, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, serie FROM r_full GROUP BY asu_nat, ben_qlt, cpam, cpl_cod, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, serie, sns_date;
+###Tables annexes (libellés)
+Les tables lib_xxx contiennent les libellés correspondants aux valeurs présentes dans les tables r_AAAAMM.
+La table cpam contient aussi le numéro de département et de région de chaque CPAM ainsi que leur libellé.
