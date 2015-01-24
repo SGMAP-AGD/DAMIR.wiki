@@ -57,4 +57,8 @@ Récupérer la liste des tables qui commencent par n :
 
 Récupérer la liste des vues:
 
-    select table_name from INFORMATION_SCHEMA.views WHERE table_schema = ANY (current_schemas(false))
+    select table_name from INFORMATION_SCHEMA.views WHERE table_schema = ANY (current_schemas(false));
+
+Sélectionner 30000 lignes au hasard dans r_full:
+
+    select * from table order by random() limit 1000;
