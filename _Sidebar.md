@@ -1,6 +1,6 @@
 * [Accueil](home)
 * [[DAMIR]]
-* [Hackathon](serveur du hackathon)
+* [Hackathon](hackathon)
 * [Fichier N](fichier N)
 * [Fichier N simplifié](fichier N simplifié)
 * [Fichier R](fichier R)
