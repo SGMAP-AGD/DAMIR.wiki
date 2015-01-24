@@ -16,11 +16,7 @@ Chaque fichier CSV mensuel a une taille d'environ 1,3 Go et environ 3,5 millions
 Un fichier CSV par mois sur la période courant de janvier 2010 à novembre 2014.
 
 ### Format d'accès durant le hackathon
-Accès par postgresql sur le serveur mis à disposition:
-- une table par mois nommée r_AAAAMM, exemple: r_201001
-- une table sur l'ensemble de la période: r_full
-
-Chaque champ a été indexé pour permettre des recherches et extractions rapides.
+voir [[fichier R simplifié]]
 
 ### Variables
 Un fichier existe avec la liste et les modalités des variables. On peut le trouver [ici](https://github.com/SGMAP-AGD/DAMIR/blob/master/Fichiers_R/documentation/descriptif_table_R.xls) (cliquer sur raw pour le télécharger)
