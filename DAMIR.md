@@ -6,16 +6,18 @@ Il a donnée lieu à plusieurs ouvertures de données : [[fichier N]], [[fichier
 
 Les informations contenues dans ce jeu de données concernent les trois parties, les trois acteurs du remboursement d'un acte médical : patient, professionnel de santé et assureur. 
 
-## actes
+![test](https://github.com/SGMAP-AGD/DAMIR/blob/master/image_wiki/schema_acte.png)
+
+## Actes
 
 Les actes sont décrits par la nature de la [[prestation]], la [nature de l'assurance](ASU_NAT), [complément d'acte](CPL_COD). Ils sont associés à un [[remboursement]].
 
-## patients
+## Patients
 
 Le patient tel qu'on l'imagine est le bénéficiaire de l'acte. Il peut ne pas être l'assuré correspondant à l'acte par exemple s'il est le conjoint ou bien l'enfant de l'assuré. Le lien entre le bénéficiaire et l'assuré est marqué par ce qu'on appelle la [qualité du bénéficiaire](BEN_QLT_COD). 
 La personne remboursée peut aussi ne pas être l'assuré. Il peut par exemple s'agir de son conjoint ou d'une personne morale. [Une des variables](DRG_AFF_NAT) porte cette information. 
 
-## professionnel de santé
+## Professionnel de santé
 
 Il y en fait deux professionnels de santé qui peuvent intervenir dans un acte médical. L’exécutant, celui qui réalise l'acte et le prescripteur qui le prescrit. La délivrance d'un médicament par exemple est exécute par un pharmacien et prescrite par un médecin.
 Le professionnel de santé est décrit pas sa catégorie, son statut juridique et sa localisation.
@@ -27,6 +29,8 @@ Il faut avoir aussi en tête que le professionnel de santé peut être un établ
 * la qualité du séjour (interne, externe, domicile)
 * Discipline de prestation: médecine générale, dialyse, etc.
 * Tarification à l'activité
+
+## Assureur
 
 
 
