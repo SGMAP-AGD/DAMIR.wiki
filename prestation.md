@@ -1,4 +1,18 @@
-La prestation est codée dans les fichiers par une variable appelé prs_nat (ou PRS_NAT)
+La prestation est codée dans les fichiers par une variable appelé prs_nat (ou PRS_NAT). 
+
+Il y a 600 modalités.
+
+Voici une liste de quelques unes d'entre elles:
+* Consultation côté C, Majoration nourrisson, Radiologie
+* Forfait journalier
+* Verre unifocaux
+* Taxis
+* Prejudice amiante
+* Pension d’invalidité, majoration tierce personne
+* Indémnité Journalière
+* Médicaments (par vignette)
+
+La liste exhaustives:
 
 | prs_nat | l_prs_nat |
 |----|----|
