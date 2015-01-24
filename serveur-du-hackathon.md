@@ -69,4 +69,4 @@ Faire une jointure entre un table r et la table cpam:
 
 Faire une vue de r_full avec moins de variables et donc un fichier plus léger et facile à manipuler, on peut faire:
 
-    SELECT SUM(rem_mon), SUM(rec_mon), SUM(dep_mon), SUM(act_dnb), SUM(act_coe), asu_nat, ben_qlt, cpam, cpl_cod, dep_mon, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, rem_tau, serie FROM r_full GROUP BY asu_nat, ben_qlt, cpam, cpl_cod, dep_mon, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, rem_tau, serie, sns_date LIMIT 10000)
+    CREATE VIEW r_full_without_top_slm_and_rem_tau AS SELECT SUM(rem_mon) AS rem_mon, SUM(rec_mon) AS rec_mon, SUM(dep_mon) AS dep_mon, SUM(act_dnb) AS act_dnb, SUM(act_coe) AS act_coe, asu_nat, ben_qlt, cpam, cpl_cod, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, serie FROM r_full GROUP BY asu_nat, ben_qlt, cpam, cpl_cod, exe_spe, exe_spe1, exe_stj1, pre_spe, pre_spe1, pre_stj1, prs_nat, serie, sns_date;
