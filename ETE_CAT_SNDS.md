@@ -1,3 +1,8 @@
+Cette variable donne la catégorie de l'établissement. 
+Est-il un centre hospitalier, un établissement de lutte contre l'alcoolisme, un centre d'urgence, de transfusion sanguine ?
+
+***
+
 | ETE_CAT_SNDS | Libellé Catégorie Etb Exécutant |
 |----|----|
 | 1101 | CENTRES HOSPITALIERS REGIONAUX |
