@@ -11,7 +11,7 @@ Ce dataset vient d'un exploitation du [[DAMIR]].
 *** 
 ## Caractéristiques du dataset
 ### Volumétrie
-Les fichiers compressés fourni par la CNAMTS par année font autours de 7 Go. Décompressé, le total sur 6 ans de 2009 à 2014 fait un peu plus de 200 Go.
+Les fichiers compressés fournis par la CNAMTS par année font autours de 7 Go. Décompressé, le total sur 6 ans de 2009 à 2014 fait un peu plus de 200 Go.
 Une année compte environ 220 millions de lignes.
 
 ### Format
