@@ -56,7 +56,7 @@ Il contient les variables suivantes:
 |  | [[BEN_QLT_COD]] |Qualité du Bénéficiaire |
 |  | [BEN_RES_ZEAT](ZEAT) |[[ZEAT]] de Résidence du Bénéficiaire |
 |  | [[MTM_NAT]] |Modulation du [[Ticket Modérateur]] |
-|  | [[BEN_CMU_TOP]] |Top Bénéficiaire CMU-C |
+|  | [[BEN_CMU_TOP]] |Top Bénéficiaire [[CMU C]] |
 |  |  | |
 | EXECUTANT |  | |
 |  | [[PSE_ACT_CAT]] |Catégorie de l' Exécutant |
