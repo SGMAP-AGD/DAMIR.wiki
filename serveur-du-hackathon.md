@@ -55,3 +55,6 @@ Récupérer la liste des tables qui commencent par n :
 
     select table_name from information_schema.tables where table_schema like 'public' and table_name like 'n%' ;
 
+Récupérer la liste des vues:
+
+    select table_name from INFORMATION_SCHEMA.views WHERE table_schema = ANY (current_schemas(false))
