@@ -2,7 +2,7 @@
 
 _Ceci est un wiki. N'hésitez pas à contribuer, corriger les erreurs et ajouter des informations utiles._
 
-Les données DAMIR sont ici entendues comme les données ouvertes par la CNAMTS et élaborées à partir du datamart DAMIR. On trouvera plus d'information générale sur ce datamart sur [cette page](DAMIR)
+Les [données DAMIR](DAMIR) sont ici entendues comme les données ouvertes par la CNAMTS et élaborées à partir du datamart DAMIR. On trouvera plus d'information générale sur ce datamart sur [cette page](DAMIR)
 
 Il y a trois jeu de données différents : [fichier N](fichier N), [fichier R](fichier R) et un fichier appelé [OpenDamir](OpenDamir). 
 
