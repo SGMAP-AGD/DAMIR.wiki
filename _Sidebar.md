@@ -6,4 +6,4 @@
 * [Fichier R](fichier R)
 * [Fichier R simplifié](fichier R simplifié)
 * [OpenDamir](OpenDamir)
-* [Données supplémentaires](https://github.com/SGMAP-AGD/DAMIR/wiki#user-content-données-supplémentaires)
+* [Données supplémentaires](https://github.com/SGMAP-AGD/DAMIR/wiki/hackathon#user-content-données-supplémentaires)
