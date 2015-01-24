@@ -92,8 +92,8 @@ Il contient les variables suivantes:
 |  | [[FLT_PAI_MNT]] |Montant de la Dépense de la Prestation [[Préfiltré]] |
 |  | [[FLT_REM_MNT]] |Montant Versé/Remboursé [[Préfiltré]] |
 |  | [[PRS_ACT_COG]] |Coefficient Global |
-|  | [[PRS_ACT_NBR]] |Dénombrement |
-|  | [[PRS_ACT_QTE]] |Quantité |
+|  | [PRS_ACT_NBR](dénombrement et quantité) |Dénombrement |
+|  | [PRS_ACT_QTE](dénombrement et quantité) |Quantité |
 |  | [[PRS_DEP_MNT]] |Montant du Dépassement |
 |  | [[PRS_PAI_MNT]] |Montant de la Dépense  |
 |  | [[PRS_REM_MNT]] |Montant Versé/Remboursé |
