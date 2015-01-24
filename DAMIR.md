@@ -2,6 +2,8 @@ Le DAMIR est un jeu de données issu du [[SNIIRAM]].
 
 Il a donnée lieu à plusieurs ouvertures de données : [[fichier N]], [[fichier R]] et [[OpenDamir]]. Ces ouvertures respectent les [[enjeux et contraintes de l'ouverture de données]].
 
+# Les acteurs du remboursemenent
+
 Les informations contenues dans ce jeu de données concernent les trois parties, les trois acteurs du remboursement d'un acte médical : patient, professionnel de santé et assureur. 
 
 ## actes
@@ -15,7 +17,7 @@ La personne remboursée peut aussi ne pas être l'assuré. Il peut par exemple s
 
 ## professionnel de santé
 
-Il y en fait deux professionnels de santé qui peuvent intervenir dans un acte médical. L'executant, celui qui réalise l'acte et le prescripteur qui le prescrit. La délivrance d'un médicament par exemple est executé par un pharmacien et préscrite par un médecin.
+Il y en fait deux professionnels de santé qui peuvent intervenir dans un acte médical. L’exécutant, celui qui réalise l'acte et le prescripteur qui le prescrit. La délivrance d'un médicament par exemple est exécute par un pharmacien et prescrite par un médecin.
 Le professionnel de santé est décrit pas sa catégorie, son statut juridique et sa localisation.
 
 Il faut avoir aussi en tête que le professionnel de santé peut être un établissement. Dans ce cas, on a des informations sur 
