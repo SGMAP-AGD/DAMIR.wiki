@@ -62,3 +62,7 @@ Récupérer la liste des vues:
 Sélectionner 1000 lignes au hasard dans r_201001:
 
     select * from r_201001 order by random() limit 1000;
+
+Faire une jointure entre un table r et la table cpam:
+
+    SELECT r.* ,c.dpt ,c.region ,c.l_dpt ,c.l_region FROM r_201001 r JOIN cpam c on r.cpam = c.cpam LIMIT 10;
