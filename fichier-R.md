@@ -1,4 +1,4 @@
-Le fichier R est un fichier issu du DAMIR, il se situe à un niveau agrégé national.
+Le fichier R est un fichier issu du DAMIR.
 Le fichier R a été présenté pour la première fois lors d'un hackathon le 26 janvier 2015. 
 
 ***
