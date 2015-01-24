@@ -59,6 +59,6 @@ Récupérer la liste des vues:
 
     select table_name from INFORMATION_SCHEMA.views WHERE table_schema = ANY (current_schemas(false));
 
-Sélectionner 30000 lignes au hasard dans r_full:
+Sélectionner 1000 lignes au hasard dans r_201001:
 
-    select * from table order by random() limit 1000;
+    select * from r_201001 order by random() limit 1000;
