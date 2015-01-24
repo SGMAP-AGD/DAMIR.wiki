@@ -6,7 +6,7 @@ Il a donnée lieu à plusieurs ouvertures de données : [[fichier N]], [[fichier
 
 Les informations contenues dans ce jeu de données concernent les trois parties, les trois acteurs du remboursement d'un acte médical : patient, professionnel de santé et assureur. 
 
-![test](https://github.com/SGMAP-AGD/DAMIR/blob/master/image_wiki/schema_acte.png)
+![schema](https://github.com/SGMAP-AGD/DAMIR/blob/master/image_wiki/schema_acte.png)
 
 ## Actes
 
@@ -28,13 +28,12 @@ Il y en fait deux professionnels de santé qui peuvent intervenir dans un acte m
 
 Le professionnel de santé est décrit pas sa [catégorie](PSE_ACT_CAT), son [statut juridique](PSE_STJ_SNDS) et sa localisation.
 
-Il faut avoir aussi en tête que le professionnel de santé peut être un établissement. Dans ce cas, on a des informations sur 
-* le type d'établissement (public, lucratif, non lucratif)
-* la catégorie d'établissement (centre hospitalier, établissement de lutte contre l'alcoolisme), urgence, transfusion sanguine, etc.)
-* le mode de fixation des tarifs (dotation globale, EHPAD, etc)
-* la qualité du séjour (interne, externe, domicile)
-* Discipline de prestation: médecine générale, dialyse, etc.
-* Tarification à l'activité
+Le professionnel de santé peut aussi être un établissement. Dans ce cas, on a des informations sur 
+* son [type d'établissement](ETE_TYP_SNDS)
+* sa [catégorie](ETE_CAT_SNDS)
+* le [mode de fixation des tarifs](MFT_COD)
+* le [mode de traitement](MDT_TYP_COD) et la [discipline](DDP_SPE_COD) de prestation relative à l'acte
+* un [indicateur de tarification à l'activité](ETE_IND_TAA)
 
 ## Assureur
 
