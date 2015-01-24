@@ -2,7 +2,7 @@ Cette variable est utile si l'on souhaite travailler sur la CMU_C ou les complé
 
 Dans ce cas, utiliser les indicateurs non préfiltrés (PRS_) en croisant avec le type de remboursement adapté (CMU_C:5,6).
 
-Pour extraire les montants relevant du Régime de Base et afin d'éviter les doubles comptes, il est nécessaire d'utiliser les indicateurs préfiltrés.([voir cette page](Préfiltré)).
+Pour extraire les montants relevant du Régime Obligatoire et afin d'éviter les doubles comptes, il est nécessaire d'utiliser les indicateurs préfiltrés.([voir cette page](Préfiltré)).
 
 | PRS_REM_TYP | Libellé Type de Remboursement |
 |----|----|
