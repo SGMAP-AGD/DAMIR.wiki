@@ -1,7 +1,8 @@
-Une préstation préfiltrée au sens du DAMIR correspond à la prestation lorsqu'il s'agit d'un remboursement de type "préstation de référence" ou bien "complément d'acte", ou bien "valeur inconnue" ([[PRS_REM_TYP]] vaut alors respectivement 0, 1 et 99). 
+Les prestations sont mises à disposition préfiltrées au sens du DAMIR pour étudier le Régime Obligatoire.
+Cela correspond à la prestation lorsqu'il s'agit d'un remboursement de type "prestation de référence" ou bien "complément d'acte", ou bien "valeur inconnue" ([[PRS_REM_TYP]] vaut alors respectivement 0, 1 et 99). 
 
-Avec cette variable, on évite les doubles-comptes que l'on a inévitablement lorsque l'on utilise les éléments non filtrés sans croiser avec le type de remboursement PRS_REM_TYP.
-
+Les indicateurs non préfiltrés sont utiles pour étudier le champs ne relevant pas du Régime Obligatoire (CMU_C, Compléments Alsace-Moselle et Prévention)
+ 
 Exemple : somme filtrée et non filtrée.
 
 | PRS_REM_TYP | PRS_REM_MNT | FLT_REM_MNT | 
