@@ -1,15 +1,19 @@
+### "Règles" du jeu
+Un hackathon est un événement collaboratif : nous attendons donc que les équipes se mélangent, collaborent et présentent leurs réutilisations à l’issue de la journée. 
+Chaque équipe se constituera autour d’un sujet, d’une question à résoudre que les données mises à disposition viennent appuyer.
+Les données sont mises à disposition exclusivement dans le cadre du hackathon et devront être utilisées dans ce cadre seulement.
 
-#### Sujets/groupes de travail
+### Sujets/groupes de travail
 
 Chacun peut ajouter ses propositions de sujets sur le [framapad](https://lite5.framapad.org/p/cj490HuTrn) de l'événement. 
 
-#### Accès aux données
+### Accès aux données
 
 Les données sont stockées sur un serveur dans une base [PostgreSQL](https://fr.wikipedia.org/wiki/PostgreSQL). 
 
 * [Quelques commandes pour se connecter au serveur et effectuer des requêtes](serveur du hackathon)
 
-#### Données supplémentaires
+### Données supplémentaires
 
 Voici une liste de jeux de données qui peuvent être appariés avec les données du DAMIR: 
 
