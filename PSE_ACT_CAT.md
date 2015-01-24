@@ -1,3 +1,5 @@
+Cette variable est précisée par [[PSE_SPE_ACT]] lorsque l'exécutant appartient à la catégorie des médecins.
+
 | PSE_ACT_CAT | Libellé Catégorie de l'Exécutant |
 |----|----|
 | 0 | ETABLISSEMENT |
