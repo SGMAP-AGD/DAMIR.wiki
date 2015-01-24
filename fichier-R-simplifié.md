@@ -7,3 +7,13 @@ On trouvera un code qui peut générer ces bases [ici](https://github.com/SGMAP-
 On simplifie aussi en gardant uniquement les information les plus primaires possibles. On supprime donc du fichier initial les information sur le département et la région que l'on peut aisément retrouver à partir du code de la CPAM. Les fichier prennent alors encore un peu moins de place pour un ensemble de csv de 13,5 Go.
 
 Une autre simplification pourrait venir des variables "regroupement de spécialité de professionels de santé".
+
+###Accès via postgresql durant le hackathon
+Accès par postgresql sur le serveur mis à disposition:
+- une table par mois nommée r_AAAAMM, exemple: r_201001
+- une table sur l'ensemble de la période: r_full
+
+Chaque champ a été indexé pour permettre des recherches et extractions rapides.
+
+Les libellés ont été reportés dans des tables "lib_xxx", exemple "lib_acu_nat".
+Les informations sur les CPAM (cpam), département (dpt), région (region) sont regroupées dans une table "cpam".
