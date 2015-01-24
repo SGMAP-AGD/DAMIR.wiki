@@ -1,3 +1,5 @@
+Cette variable précise [[PSE_ACT_SNDS]] lorsque l'exécutant appartient à la catégorie des médecins.
+
 | PSE_SPE_SNDS | Libellé Spécialité Médicale PS Exécutant |
 |----|----|
 | 0 | NON RENSEIGNE |
