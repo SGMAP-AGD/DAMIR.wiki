@@ -89,7 +89,7 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | [[TOP_PS5_TRG]] |Top Périmètre hors [[CMU C]], Complément Alsace Moselle et Prévention |
 |  |  | |
 | INDICATEURS |  | |
-|  | [[PRS_ACT_COG]] |Coefficient Global |
+|  | [PRS_ACT_COG](coefficient global) |Coefficient Global |
 |  | [PRS_ACT_NBR](dénombrement et quantité) |Dénombrement |
 |  | [PRS_ACT_QTE](dénombrement et quantité) |Quantité |
 |  | [[PRS_DEP_MNT]] |Montant du Dépassement |
