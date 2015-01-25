@@ -37,6 +37,7 @@ Le professionnel de santé peut aussi être un établissement. Dans ce cas, on a
 
 ## Assureur
 
+L'assureur n'est pas toujours le même, il dépend de la caisse d'affiliation. Il y a aussi une distinction entre régime général et section locale mutualiste ([SLM](https://github.com/SGMAP-AGD/DAMIR/wiki/Top-Sections-Locales-Mutualistes)).
 
 
 
