@@ -10,7 +10,7 @@ Les informations contenues dans ce jeu de données concernent les trois parties,
 
 ## Actes
 
-Les actes sont décrits par la nature de la [[prestation]], la [nature de l'assurance](ASU_NAT), [complément d'acte](CPL_COD). Ils sont associés à un [[remboursement]].
+Les actes sont décrits par la nature de la [[prestation]], la [nature de l'assurance](ASU_NAT), [[complément d'acte]]. Ils sont associés à un [[remboursement]].
 
 ## Patients
 
