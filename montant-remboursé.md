@@ -1,0 +1,1 @@
+Montant que l’Assurance Maladie rembourse à l’assuré : (base de remboursement * taux de remboursement).
