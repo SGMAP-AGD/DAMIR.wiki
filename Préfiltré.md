@@ -1,20 +1,6 @@
 Les prestations sont mises à disposition préfiltrées au sens du DAMIR pour étudier le Régime Obligatoire.
 Cela correspond à la prestation lorsqu'il s'agit d'un remboursement de type "prestation de référence" ou bien "complément d'acte", ou bien "valeur inconnue" ([[PRS_REM_TYP]] vaut alors respectivement 0, 1 et 99).
  
-Les règles de gestion des indicateurs pré filtrés sont les suivantes :
-
--Coefficient Global, Dénombrement, Quantité, Dépassement préfiltrés
-
-si type de remboursement = 0 sinon  alimenté à 0
-
--Montant de la Dépense de la Prestation Préfiltrée
-
-Le montant de la dépense préfiltré FLT_PAI_MNT est un cas particulier car il remonte la globalité de la dépense (Régime Obligatoire + CMUC, Complément Alsace Moselle ou  Prévention) sur le type de de remboursement 0.
-
-
--Montant Versé/Remboursé Préfiltré
-
-si type de remboursement=0 ou 1 sinon alimenté à 0
 
 Les indicateurs non préfiltrés sont par-contre utiles pour étudier le champs ne relevant pas du Régime Obligatoire (CMU_C, Compléments Alsace-Moselle et Prévention)
 
