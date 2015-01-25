@@ -4,6 +4,7 @@ Cela correspond à la prestation lorsqu'il s'agit d'un remboursement de type "pr
 Les règles de gestion des indicateurs pré filtrés sont les suivantes :
 
 Coefficient Global, Dénombrement, Quantité, Dépassement préfiltrés
+
 si type de remboursement = 0 sinon  alimenté à 0
 
 Montant de la Dépense de la Prestation Préfiltrée
