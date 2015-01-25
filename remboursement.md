@@ -1,6 +1,6 @@
 ## Schéma général de remboursement
 
-Certains éléments (indemnités journalières, pension invalidité, etc) ne rentre pas dans dans le schéma ci-dessous et mériteraient d'être précisés.
+Certains éléments (indemnités journalières, pension invalidité, etc) ne rentrent pas dans dans le schéma ci-dessous et mériteraient d'être précisés.
 
 Le remboursement de l'assurance maladie se fait à partir d'un calcul établi sur la base de remboursement [[PRS_RMB_BASE]]. 
 
