@@ -1,3 +1,5 @@
+Risque au titre duquel est prise en charge la prestation: Maladie, Maternité, Accident du Travail-Maladie Professionnelle, Invalidité, Décès
+
 | asu_nat | l_asu_nat |
 |----|----|
 | 1 | Maladie |
