@@ -20,7 +20,7 @@ Un fichier csv par an sur la période courant de 2009 à 2014.
 ### Variables
 Un fichier existe avec la liste et les modalités des variables. On peut le trouver [ici](https://github.com/SGMAP-AGD/DAMIR/blob/master/OpenDamir/documentation/Lexique%20open-DAMIR.xls) (cliquer sur raw pour le télécharger).
 
-Il contient les variables suivantes: 
+Il contient les variables suivantes (celles indexées dans postgresql sont en **gras**, en _italique_ celles absentes de la base postgresql): 
 
 
 |  | Variable |Libellé |
@@ -39,7 +39,7 @@ Il contient les variables suivantes:
 |  | [[PRS_REM_TAU]] |**Taux de Remboursement** |
 |  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
 |  | [[PRS_FJH_TYP]] |Type de Prise en Charge Forfait Journalier |
-|  | [[PRS_PDS_QCP]] |Code Qualificatif Parcours de Soins (sortie) |
+|  | [[PRS_PDS_QCP]] |**Code Qualificatif Parcours de Soins** (sortie) |
 |  | [[DRG_AFF_NAT]] |Nature du Destinataire de Règlement affiné |
 |  | [[PRS_REM_TYP]] |Type de Remboursement |
 |  |  | |
@@ -47,13 +47,13 @@ Il contient les variables suivantes:
 |  | [ORG_CLE_ZEAT](ZEAT) |[[ZEAT]] de l'Organisme de Liquidation |
 |  |  | |
 | PERIODE |  | |
-|  | [[SOI_ANN]] |Année de Soins |
-|  | [[SOI_MOI]] |Mois de Soins |
+|  | [[SOI_ANN]] |**Année de Soins** |
+|  | [[SOI_MOI]] |**Mois de Soins** |
 |  |  | |
 | BENEFICIAIRE |  | |
-|  | [[BEN_SEX_COD]] |Sexe du Bénéficiaire |
-|  | [[AGE_BEN_SNDS]] |Tranche d'Age Bénéficiaire au moment des soins |
-|  | [[BEN_QLT_COD]] |Qualité du Bénéficiaire |
+|  | [[BEN_SEX_COD]] |**Sexe du Bénéficiaire** |
+|  | [[AGE_BEN_SNDS]] |**Tranche d'Age Bénéficiaire au moment des soins** |
+|  | [[BEN_QLT_COD]] |**Qualité du Bénéficiaire** |
 |  | [BEN_RES_ZEAT](ZEAT) |[[ZEAT]] de Résidence du Bénéficiaire |
 |  | [[MTM_NAT]] |Modulation du [[Ticket Modérateur]] |
 |  | [[BEN_CMU_TOP]] |Top Bénéficiaire [[CMU C]] |
@@ -73,24 +73,24 @@ Il contient les variables suivantes:
 |  | [[ETE_IND_TAA]] |Indicateur [[TAA]] Privé/Public |
 |  |  | |
 | PRESCRIPTEUR |  | |
-|  | [[PSP_ACT_CAT]] |Catégorie du Prescripteur |
+|  | [[PSP_ACT_CAT]] |**Catégorie du Prescripteur** |
 |  | [[PSP_SPE_SNDS]] |Spécialité Médicale Professionnel de Santé Exécutant |
-|  | [[PSP_ACT_SNDS]] |Nature d'Activité Professionnel de Santé Prescripteur |
-|  | [PRE_INS_ZEAT](ZEAT) |[[ZEAT]] du Professionnel de Santé Prescripteur |
-|  | [[PSP_STJ_SNDS]] |Statut Juridique Professionnel de Santé Prescripteur |
-|  | [ETP_ZEAT_COD](ZEAT) |[[ZEAT]] d'Implantation Etb Prescripteur |
-|  | [[ETP_CAT_SNDS]] |Catégorie Etb Prescripteur |
+|  | [[PSP_ACT_SNDS]] |**Nature d'Activité Professionnel de Santé Prescripteur** |
+|  | [PRE_INS_ZEAT](ZEAT) |**[[ZEAT]] du Professionnel de Santé Prescripteur** |
+|  | [[PSP_STJ_SNDS]] |**Statut Juridique Professionnel de Santé Prescripteur** |
+|  | [ETP_ZEAT_COD](ZEAT) |**[[ZEAT]] d'Implantation Etb Prescripteur** |
+|  | [[ETP_CAT_SNDS]] |**Catégorie Etb Prescripteur** |
 |  |  | |
 | TOP PS5 |  | |
 |  | [[TOP_PS5_TRG]] |Top Périmètre hors [[CMU C]], Complément Alsace Moselle et Prévention |
 |  |  | |
 | INDICATEURS |  | |
-|  | [[FLT_ACT_COG]] |Coefficient Global de la Prestation [[Préfiltré]] |
-|  | [[FLT_ACT_NBR]] |Dénombrement de la Prestation [[Préfiltré]] |
-|  | [[FLT_ACT_QTE]] |Quantité de la Prestation [Préfiltrée](Préfiltré) |
-|  | [[FLT_DEP_MNT]] |Montant du Dépassement de la Prestation [[Préfiltré]] |
-|  | [[FLT_PAI_MNT]] |Montant de la Dépense de la Prestation [[Préfiltré]] |
-|  | [[FLT_REM_MNT]] |Montant Versé/Remboursé [[Préfiltré]] |
+|  | [[FLT_ACT_COG]] |_Coefficient Global de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_ACT_NBR]] |_Dénombrement de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_ACT_QTE]] |_Quantité de la Prestation [Préfiltrée](Préfiltré)_ |
+|  | [[FLT_DEP_MNT]] |_Montant du Dépassement de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_PAI_MNT]] |_Montant de la Dépense de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_REM_MNT]] |_Montant Versé/Remboursé [[Préfiltré]]_ |
 |  | [[PRS_ACT_COG]] |Coefficient Global |
 |  | [PRS_ACT_NBR](dénombrement et quantité) |Dénombrement |
 |  | [PRS_ACT_QTE](dénombrement et quantité) |Quantité |
