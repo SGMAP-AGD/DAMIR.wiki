@@ -26,8 +26,10 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | Variable |Libellé |
 |----|----|----|
 |  |  | |
-| PERIODE DE TRAITEMENT |  | |
+| DATE |  | |
 |  | [[FLX_ANN_MOI]] |**Année et Mois de Traitement** |
+|  | [[SOI_ANN]] |**Année de Soins** |
+|  | [[SOI_MOI]] |**Mois de Soins** |
 |  |  | |
 | PRESTATION |  | |
 |  | [[PRS_NAT]] (prestation) |**Nature de Prestation** |
@@ -35,35 +37,35 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | [[ATT_NAT]] |Nature de l'Accident du Travail |
 |  | [[CPT_ENV_TYP]] |Type d'Enveloppe |
 |  | [[CPL_COD]] |Complément d'Acte |
+|  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
+| Caractéristiques du Remboursement |  | |
 |  | [[EXO_MTF]] |Motif d'Exonération du [[Ticket Modérateur]] |
 |  | [[PRS_REM_TAU]] |**Taux de Remboursement** |
-|  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
+|  | [[MTM_NAT]] |Modulation du [[Ticket Modérateur]] |
 |  | [[PRS_FJH_TYP]] |Type de Prise en Charge Forfait Journalier |
 |  | [[PRS_PDS_QCP]] |**Code Qualificatif Parcours de Soins** (sortie) |
-|  | [[DRG_AFF_NAT]] |Nature du Destinataire de Règlement affiné |
 |  | [[PRS_REM_TYP]] |Type de Remboursement |
 |  |  | |
 | ORGANISME |  | |
 |  | [ORG_CLE_ZEAT](ZEAT) |[[ZEAT]] de l'Organisme de Liquidation |
-|  |  | |
-| PERIODE |  | |
-|  | [[SOI_ANN]] |**Année de Soins** |
-|  | [[SOI_MOI]] |**Mois de Soins** |
 |  |  | |
 | BENEFICIAIRE |  | |
 |  | [[BEN_SEX_COD]] |**Sexe du Bénéficiaire** |
 |  | [[AGE_BEN_SNDS]] |**Tranche d'Age Bénéficiaire au moment des soins** |
 |  | [[BEN_QLT_COD]] |**Qualité du Bénéficiaire** |
 |  | [BEN_RES_ZEAT](ZEAT) |[[ZEAT]] de Résidence du Bénéficiaire |
-|  | [[MTM_NAT]] |Modulation du [[Ticket Modérateur]] |
+|  | [[DRG_AFF_NAT]] |Nature du Destinataire de Règlement affiné |
 |  | [[BEN_CMU_TOP]] |Top Bénéficiaire [[CMU C]] |
 |  |  | |
-| EXECUTANT |  | |
+| Professionels de santé |  | |
+|  | EXECUTANT | |
+|  |  | PROFESSIONNEL |
 |  | [[PSE_ACT_CAT]] |Catégorie de l' Exécutant |
 |  | [[PSE_SPE_SNDS]] |Spécialité Médicale Professionnel de Santé Exécutant |
 |  | [[PSE_ACT_SNDS]] |Nature d'Activité Professionnel de Santé Exécutant |
 |  | [EXE_INS_ZEAT](ZEAT) |[[ZEAT]] du Professionnel de Santé Exécutant |
 |  | [[PSE_STJ_SNDS]] |Statut Juridique Professionnel de Santé Exécutant |
+|  |  | ETABLISSEMENT |
 |  | [ETE_ZEAT_COD](ZEAT) |[[ZEAT]] d'Implantation Etb Exécutant |
 |  | [[ETE_TYP_SNDS]] |Type Etb Exécutant |
 |  | [[ETE_CAT_SNDS]] |Catégorie Etb Exécutant |
@@ -72,12 +74,14 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | [[MFT_COD]] |Mode de Fixation des Tarifs Etb Exécutant |
 |  | [[ETE_IND_TAA]] |Indicateur [[TAA]] Privé/Public |
 |  |  | |
-| PRESCRIPTEUR |  | |
+|  | PRESCRIPTEUR | |
+|  |  | PROFESSIONNEL |
 |  | [[PSP_ACT_CAT]] |**Catégorie du Prescripteur** |
 |  | [[PSP_SPE_SNDS]] |Spécialité Médicale Professionnel de Santé Exécutant |
 |  | [[PSP_ACT_SNDS]] |**Nature d'Activité Professionnel de Santé Prescripteur** |
 |  | [PRE_INS_ZEAT](ZEAT) |**[[ZEAT]] du Professionnel de Santé Prescripteur** |
 |  | [[PSP_STJ_SNDS]] |**Statut Juridique Professionnel de Santé Prescripteur** |
+|  |  | ETABLISSEMENT |
 |  | [ETP_ZEAT_COD](ZEAT) |**[[ZEAT]] d'Implantation Etb Prescripteur** |
 |  | [[ETP_CAT_SNDS]] |**Catégorie Etb Prescripteur** |
 |  |  | |
