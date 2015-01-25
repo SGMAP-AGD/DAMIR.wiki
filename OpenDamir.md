@@ -32,7 +32,7 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | [[SOI_MOI]] |**Mois de Soins** |
 |  |  | |
 | PRESTATION |  | |
-|  | [[PRS_NAT]] (prestation) |**Nature de Prestation** |
+|  | [PRS_NAT](prestation) |**Nature de Prestation** |
 |  | [[ASU_NAT]] |**Nature d'Assurance** |
 |  | [[ATT_NAT]] |Nature de l'Accident du Travail |
 |  | [[CPT_ENV_TYP]] |Type d'Enveloppe |
