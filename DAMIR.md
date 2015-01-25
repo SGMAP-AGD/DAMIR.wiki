@@ -18,7 +18,7 @@ Le patient tel qu'on l'imagine est **le bénéficiaire** de l'acte. On peut conn
 Les informations sur le [[remboursement]] peuvent aussi donner des informations sur le bénéficiaire, en particulier pour ce qui est des motifs d'exonération.
 
  Il peut ne pas être **l'assuré** correspondant à l'acte par exemple s'il est le conjoint ou bien l'enfant de l'assuré. Le lien entre le bénéficiaire et l'assuré est marqué par ce qu'on appelle la [qualité du bénéficiaire](BEN_QLT_COD). 
-Les informations sur le remboursement (voir plus loin) peuvent aussi donner des informations sur l'assuré.
+Les informations sur le [[remboursement]] peuvent aussi donner des informations sur l'assuré.
 
 **La personne remboursée** peut aussi ne pas être l'assuré. Il peut par exemple s'agir de son conjoint ou d'une personne morale. [Une variable](DRG_AFF_NAT) précise qui est le bénéficiaire. 
 
