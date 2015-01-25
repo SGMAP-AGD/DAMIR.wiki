@@ -1,3 +1,7 @@
+## Schéma général de remboursement
+
+Certains éléments (indemnités journalières, pension invalidité, etc) ne rentre pas dans dans le schéma ci-dessous et mériteraient d'être précisés.
+
 Le remboursement de l'assurance maladie se fait à partir d'un calcul établi sur la base de remboursement [[PRS_RMB_BASE]]. 
 
 Quand on a des dépassements d'honoraires (et d'honoraires seulement), ils sont comptabilisés dans la variable [[PRS_DEP_MNT]]. Sinon, pour l'optique, par exemple, `PRS_DEP_MNT = 0`.
