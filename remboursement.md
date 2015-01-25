@@ -1,17 +1,15 @@
-Le remboursement de l'assurance maladie se fait à partir d'un calcul établi sur 
+Le remboursement de l'assurance maladie se fait à partir d'un calcul établi sur la base de remboursement [[PRS_RMB_BASE]]. 
 
-[« Remboursement sécu » par Chatsam — Travail personnel. Sous licence CC BY-SA 3.0 via Wikimedia Commons - http://commons.wikimedia.org/wiki/File:Remboursement_s%C3%A9cu.png#mediaviewer/File:Remboursement_s%C3%A9cu.png](http://fr.wikipedia.org/wiki/Ticket_mod%C3%A9rateur#mediaviewer/File:Remboursement_s%C3%A9cu.png)
+Quand on a des dépassements d'honoraires (et d'honoraires seulement), ils sont comptabilisés dans la variable [[PRS_DEP_MNT]]. Sinon, pour l'optique, par exemple, `PRS_DEP_MNT = 0`.
 
-![« Remboursement sécu » par Chatsam — Travail personnel. Sous licence CC BY-SA 3.0 via Wikimedia Commons - http://commons.wikimedia.org/wiki/File:Remboursement_s%C3%A9cu.png#mediaviewer/File:Remboursement_s%C3%A9cu.png](http://fr.wikipedia.org/wiki/Ticket_mod%C3%A9rateur#mediaviewer/File:Remboursement_s%C3%A9cu.png)
+On a:
 
-![test2](http://fr.wikipedia.org/wiki/Ticket_mod%C3%A9rateur#mediaviewer/File:Remboursement_s%C3%A9cu.png)
+ `PRS_PAI_MNT = PRS_RMB_BASE + PRS_DEP_MNT`
+
+A partir de la base de remboursement, on déduit un ticket modérateur et obtient le montant remboursé -> [[PRS_REM_MNT]].
+
+Les participations forfaitaires et franchises médicales ne sont pas précisée et sont comprises dans le montant remboursé (à vérifier).
+
+![« Remboursement sécu » par Chatsam — Travail personnel. Sous licence CC BY-SA 3.0 via Wikimedia Commons - http://commons.wikimedia.org/wiki/File:Remboursement_s%C3%A9cu.png#mediaviewer/File:Remboursement_s%C3%A9cu.png](https://github.com/SGMAP-AGD/DAMIR/blob/master/image_wiki/Remboursement_s%C3%A9cu_DAMIR.png)
 
 
-> On a bien PRS_PAI_MNT = PRS_RMB_BASE + PRS_DEP_MNT ?
-
-La variable PRS_DEP_MNT correspond aux dépassements d'HONORAIRES.
-Donc PRS_PAI_MNT=PRS_RMB_BASE + PRS_DEP_MNT  n'est valable que sur ce champs.
-
-Par exemple, pour l'optique, PRS_DEP_MNT=0
-Par contre, PRS_PAI_MNT comprend bien les dépassements.
-Il est possible de calculer ce dépassement par PRS_PAI_MNT-PRS_RMB_BASE
