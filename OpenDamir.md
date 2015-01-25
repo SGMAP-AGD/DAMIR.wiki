@@ -36,7 +36,7 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | [[ASU_NAT]] |**Nature d'Assurance** |
 |  | [[ATT_NAT]] |Nature de l'Accident du Travail |
 |  | [[CPT_ENV_TYP]] |Type d'Enveloppe |
-|  | [[CPL_COD]] |Complément d'Acte |
+|  | [CPL_COD](complement d'acte) |Complément d'Acte |
 |  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
 | Caractéristiques du Remboursement |  | |
 |  | [[EXO_MTF]] |Motif d'Exonération du [[Ticket Modérateur]] |
