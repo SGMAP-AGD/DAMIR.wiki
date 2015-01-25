@@ -4,7 +4,7 @@ Il a donnée lieu à plusieurs ouvertures de données : [[fichier N]], [[fichier
 
 # Les acteurs du remboursemenent
 
-Les informations contenues dans ce jeu de données concernent les trois parties, les trois acteurs du remboursement d'un acte médical : patient, professionnel de santé et assureur. 
+Les informations contenues dans ce jeu de données concernent les trois parties, les trois acteurs du [[remboursement]] d'un acte médical : patient, professionnel de santé et assureur. 
 
 ![schema](https://github.com/SGMAP-AGD/DAMIR/blob/master/image_wiki/schema_acte.png)
 
@@ -15,7 +15,7 @@ Les actes sont décrits par la nature de la [[prestation]], la [nature de l'assu
 ## Patients
 
 Le patient tel qu'on l'imagine est **le bénéficiaire** de l'acte. On peut connaitre son age, son sexe, s'il est bénéficiaire de la CMU et son lieu de résidence.
-Les informations sur le remboursement (voir plus loin) peuvent aussi donner des informations sur le bénéficiaire, en particulier pour ce qui est des motifs d'exonération.
+Les informations sur le [[remboursement]] peuvent aussi donner des informations sur le bénéficiaire, en particulier pour ce qui est des motifs d'exonération.
 
  Il peut ne pas être **l'assuré** correspondant à l'acte par exemple s'il est le conjoint ou bien l'enfant de l'assuré. Le lien entre le bénéficiaire et l'assuré est marqué par ce qu'on appelle la [qualité du bénéficiaire](BEN_QLT_COD). 
 Les informations sur le remboursement (voir plus loin) peuvent aussi donner des informations sur l'assuré.
