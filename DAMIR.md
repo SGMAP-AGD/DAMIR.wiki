@@ -39,6 +39,23 @@ Le professionnel de santé peut aussi être un établissement. Dans ce cas, on a
 
 L'assureur n'est pas toujours le même, il dépend de la caisse d'affiliation. Il y a aussi une distinction entre régime général et section locale mutualiste ([SLM](https://github.com/SGMAP-AGD/DAMIR/wiki/Top-Sections-Locales-Mutualistes)).
 
+# Axe spatial et axe temporel.
+
+### Axe spatial
+
+On a de l'information sur plusieurs lieux dans le DAMIR. On a la localisation de la résidence de l'assuré, de celle de la caisse locale d'affiliation mais aussi de celles des professionnels de santé, exécutant et prescripteur qu'il soit un professionnel ou un établissement.
+
+Les autres informations spatiales peuvent être liés à un régime de remboursement différent: celui de l'Alsace-Moselle, ou celui associé aux frontaliers.
+
+### Axe temporel
+
+On a l'information sur la date de soin et sur la date de remboursement (ou de traitement). 
+
+Le complément d'acte (la majoration) donne aussi une information sur le moment de l'acte (soir, weekend).
+
+L'association prescripteur - exécutant peut donner une information sur la séquence puisque logiquement, le prescripteur a été vu avant (ou en même temps) que l'exécutant. L'information sur le parcours de soin peut aussi donner une indication. 
+
+Enfin, des informations pseudo-temporelles relatives au temps du soin dans la vie du bénéficiaires. On connait l'âge du bénéficiaire. L'information sur le motif d'exonération donne l'indication sur la grossesse mais aussi la situation dans la vie de l'assuré peut aussi être appréhendée au travers de la personne remboursée (conjoint, conjoints séparés, veuf(ve), etc. 
 
 
 
