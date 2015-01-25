@@ -16,7 +16,7 @@ Le montant de la dépense préfiltré FLT_PAI_MNT est un cas particulier car il 
 
 si type de remboursement=0 ou 1 sinon alimenté à 0
 
-Les indicateurs non préfiltrés sont utiles pour étudier le champs ne relevant pas du Régime Obligatoire (CMU_C, Compléments Alsace-Moselle et Prévention)
+Les indicateurs non préfiltrés sont par-contre utiles pour étudier le champs ne relevant pas du Régime Obligatoire (CMU_C, Compléments Alsace-Moselle et Prévention)
 
 Exemple : somme filtrée et non filtrée.
 
