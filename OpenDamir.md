@@ -15,7 +15,7 @@ Les fichiers compressés fournis par la CNAMTS par année font autours de 7 Go. 
 Une année compte environ 220 millions de lignes.
 
 ### Format
-Un fichier csv par an sur la période courant de 2009 à 2014.
+Une table par an sur la période courant de 2009 à 2014.
  
 ### Variables
 Un fichier existe avec la liste et les modalités des variables. On peut le trouver [ici](https://github.com/SGMAP-AGD/DAMIR/blob/master/OpenDamir/documentation/Lexique%20open-DAMIR.xls) (cliquer sur raw pour le télécharger).
