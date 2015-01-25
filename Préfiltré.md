@@ -7,6 +7,7 @@ Coefficient Global, Dénombrement, Quantité, Dépassement préfiltrés
 si type de remboursement = 0 sinon  alimenté à 0
 
 Montant de la Dépense de la Prestation Préfiltrée
+
 Le montant payé préfiltré FLT_PAI_MNT est un cas particulier car il remonte la globalité de la dépense (Régime Obligatoire + CMUC, Complément Alsace Moselle ou  Prévention) sur le type de de remboursement 0.
 
 
