@@ -1,3 +1,5 @@
+Numéro de la Caisse Primaire d'Assurance Maladie de rattachement du bénéficaire des soins
+
 | cpam | l_cpam |
 |----|----|
 | 11 | 011-Bourg-en-Bresse |
