@@ -89,12 +89,6 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | [[TOP_PS5_TRG]] |Top Périmètre hors [[CMU C]], Complément Alsace Moselle et Prévention |
 |  |  | |
 | INDICATEURS |  | |
-|  | [[FLT_ACT_COG]] |_Coefficient Global de la Prestation [[Préfiltré]]_ |
-|  | [[FLT_ACT_NBR]] |_Dénombrement de la Prestation [[Préfiltré]]_ |
-|  | [[FLT_ACT_QTE]] |_Quantité de la Prestation [Préfiltrée](Préfiltré)_ |
-|  | [[FLT_DEP_MNT]] |_Montant du Dépassement de la Prestation [[Préfiltré]]_ |
-|  | [[FLT_PAI_MNT]] |_Montant de la Dépense de la Prestation [[Préfiltré]]_ |
-|  | [[FLT_REM_MNT]] |_Montant Versé/Remboursé [[Préfiltré]]_ |
 |  | [[PRS_ACT_COG]] |Coefficient Global |
 |  | [PRS_ACT_NBR](dénombrement et quantité) |Dénombrement |
 |  | [PRS_ACT_QTE](dénombrement et quantité) |Quantité |
@@ -102,6 +96,13 @@ Il contient les variables suivantes (celles indexées dans postgresql sont en **
 |  | [[PRS_PAI_MNT]] |Montant de la Dépense  |
 |  | [[PRS_REM_MNT]] |Montant Versé/Remboursé |
 |  | [[PRS_REM_BSE]] |Base de Remboursement |
+| Indicateurs supprimés |  | |
+|  | [[FLT_ACT_COG]] |_Coefficient Global de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_ACT_NBR]] |_Dénombrement de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_ACT_QTE]] |_Quantité de la Prestation [Préfiltrée](Préfiltré)_ |
+|  | [[FLT_DEP_MNT]] |_Montant du Dépassement de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_PAI_MNT]] |_Montant de la Dépense de la Prestation [[Préfiltré]]_ |
+|  | [[FLT_REM_MNT]] |_Montant Versé/Remboursé [[Préfiltré]]_ |
 
 
 On peut trouver la liste brute des variables (utiles pour les requêtes SQL) ci-dessous:
