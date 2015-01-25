@@ -3,16 +3,16 @@ Cela correspond à la prestation lorsqu'il s'agit d'un remboursement de type "pr
  
 Les règles de gestion des indicateurs pré filtrés sont les suivantes :
 
-Coefficient Global, Dénombrement, Quantité, Dépassement préfiltrés
+-Coefficient Global, Dénombrement, Quantité, Dépassement préfiltrés
 
 si type de remboursement = 0 sinon  alimenté à 0
 
-Montant de la Dépense de la Prestation Préfiltrée
+-Montant de la Dépense de la Prestation Préfiltrée
 
-Le montant payé préfiltré FLT_PAI_MNT est un cas particulier car il remonte la globalité de la dépense (Régime Obligatoire + CMUC, Complément Alsace Moselle ou  Prévention) sur le type de de remboursement 0.
+-Le montant payé préfiltré FLT_PAI_MNT est un cas particulier car il remonte la globalité de la dépense (Régime Obligatoire + CMUC, Complément Alsace Moselle ou  Prévention) sur le type de de remboursement 0.
 
 
-Montant Versé/Remboursé Préfiltré
+-Montant Versé/Remboursé Préfiltré
 
 si type de remboursement=0 ou 1 sinon alimenté à 0
 
