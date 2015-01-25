@@ -1,3 +1,7 @@
+On trouvera des précisions sur le parcours de soins sur le site [ameli.fr](http://www.ameli.fr/assures/soins-et-remboursements/comment-etre-rembourse/le-parcours-de-soins-coordonnes/objectif-des-soins-coordonnes.php)
+
+***
+
 | PRS_PDS_QCP | Libellé Code Qualificatif Parcours de Soins (sortie) |
 |----|----|
 | 0 | SANS OBJET |
