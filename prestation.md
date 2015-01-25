@@ -1,4 +1,4 @@
-La prestation est codée dans les fichiers par une variable appelé prs_nat (ou PRS_NAT). 
+Chaque prestation est codifiée par un code à 4 chiffres dans le SNIIRAM.  Une prestation est un acte réalisé par professionnel de santé (médécin, auxiliaire, …) ou un produit de santé (médicament, prothèse, ..) pris en charge par l'assurance maladie.  Cela peut être également un versement de prestation en espèces (indemnités journalières dans le cas d'un arrêt maladie, rente d'accident du travail, pension d'invalidité)...
 
 Il y a 600 modalités.
 
