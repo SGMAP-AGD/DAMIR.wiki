@@ -1,3 +1,8 @@
+Le remboursement de l'assurance maladie se fait à partir d'un calcul établi sur 
+
+[« Remboursement sécu » par Chatsam — Travail personnel. Sous licence CC BY-SA 3.0 via Wikimedia Commons - http://commons.wikimedia.org/wiki/File:Remboursement_s%C3%A9cu.png#mediaviewer/File:Remboursement_s%C3%A9cu.png](http://fr.wikipedia.org/wiki/Ticket_mod%C3%A9rateur#mediaviewer/File:Remboursement_s%C3%A9cu.png)
+
+![« Remboursement sécu » par Chatsam — Travail personnel. Sous licence CC BY-SA 3.0 via Wikimedia Commons - http://commons.wikimedia.org/wiki/File:Remboursement_s%C3%A9cu.png#mediaviewer/File:Remboursement_s%C3%A9cu.png](http://fr.wikipedia.org/wiki/Ticket_mod%C3%A9rateur#mediaviewer/File:Remboursement_s%C3%A9cu.png)
 
 
 > On a bien PRS_PAI_MNT = PRS_RMB_BASE + PRS_DEP_MNT ?
