@@ -27,16 +27,16 @@ Il contient les variables suivantes:
 |----|----|----|
 |  |  | |
 | PERIODE DE TRAITEMENT |  | |
-|  | [[**FLX_ANN_MOI**]] |Année et Mois de Traitement |
+|  | [[FLX_ANN_MOI]] |**Année et Mois de Traitement** |
 |  |  | |
 | PRESTATION |  | |
-|  | [**PRS_NAT**](prestation) |Nature de Prestation |
-|  | [[ASU_NAT]] |Nature d'Assurance |
+|  | [[PRS_NAT]] (prestation) |**Nature de Prestation** |
+|  | [[ASU_NAT]] |**Nature d'Assurance** |
 |  | [[ATT_NAT]] |Nature de l'Accident du Travail |
 |  | [[CPT_ENV_TYP]] |Type d'Enveloppe |
 |  | [[CPL_COD]] |Complément d'Acte |
 |  | [[EXO_MTF]] |Motif d'Exonération du [[Ticket Modérateur]] |
-|  | [[PRS_REM_TAU]] |Taux de Remboursement |
+|  | [[PRS_REM_TAU]] |**Taux de Remboursement** |
 |  | [[PRS_PPU_SEC]] |Code Secteur Privé/Public |
 |  | [[PRS_FJH_TYP]] |Type de Prise en Charge Forfait Journalier |
 |  | [[PRS_PDS_QCP]] |Code Qualificatif Parcours de Soins (sortie) |
