@@ -1,3 +1,5 @@
+Une série de la Statistique Mensuelle est un poste de dépenses obtenu par croisement de la prestation et de la spécialité exécutant. Pour ce qui concerne le médicament, un croisement est également opéré avec le taux de remboursement 
+
 144 modalités. Il semble qu'on n'ait pas tous les libéllés ici. A vérifier.
 
 | serie | l_serie |
