@@ -13,6 +13,7 @@ Le montant payé préfiltré FLT_PAI_MNT est un cas particulier car il remonte l
 
 
 Montant Versé/Remboursé Préfiltré
+
 si type de remboursement=0 ou 1 sinon alimenté à 0
 
 Les indicateurs non préfiltrés sont utiles pour étudier le champs ne relevant pas du Régime Obligatoire (CMU_C, Compléments Alsace-Moselle et Prévention)
