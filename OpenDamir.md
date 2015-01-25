@@ -1,5 +1,7 @@
 Le fichier OpenDamir est un fichier issu du DAMIR, il contient un grand nombre de variables. Les âges et les localisations sont regroupées afin de limiter le risque de ré-identification.
 
+Les actes sont regroupés en un certain nombre de catégories.
+
 L'ensemble des dépenses de remboursement, tous régimes confondus, de l'Assurance Maladie sont couvertes par cette base de données, à l'exception d'une grande majorité des prestations hospitalières du secteur public.
 
 Le fichier OpenDamir a été présenté pour la première fois lors d'un hackathon le 26 janvier 2015. 
