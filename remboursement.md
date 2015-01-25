@@ -1,3 +1,14 @@
+Le schéma en bas de cette page évoque le [[ticket modérateur]]. 
+
+Le bénéficiaire peut avoir certaines caractéristiques qui vont faire qu'il va être exonéré du ticket modérateur. Dans ce cas, le motif d'exonération est porté par la variable [[EXO_MTF]].
+
+Sans être exonéré, le ticket peut être modulé. Dans ce cas, la raison de la modulation est présente dans la variable [[MTM_NAT]].
+
+Enfin, la position dans le parcours de soin va aussi modifier le ticket modérateur. On a l'information dans la variable [[PRS_PDS_QCP]]
+
+
+
+
 ## Schéma général de remboursement
 
 Certains éléments (indemnités journalières, pension invalidité, etc) ne rentrent pas dans dans le schéma ci-dessous et mériteraient d'être précisés.
