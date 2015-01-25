@@ -27,10 +27,10 @@ Il contient les variables suivantes:
 |----|----|----|
 |  |  | |
 | PERIODE DE TRAITEMENT |  | |
-|  | [[FLX_ANN_MOI]] |Année et Mois de Traitement |
+|  | [[**FLX_ANN_MOI**]] |Année et Mois de Traitement |
 |  |  | |
 | PRESTATION |  | |
-|  | [PRS_NAT](prestation) |Nature de Prestation |
+|  | [**PRS_NAT**](prestation) |Nature de Prestation |
 |  | [[ASU_NAT]] |Nature d'Assurance |
 |  | [[ATT_NAT]] |Nature de l'Accident du Travail |
 |  | [[CPT_ENV_TYP]] |Type d'Enveloppe |
