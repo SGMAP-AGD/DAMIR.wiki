@@ -8,8 +8,6 @@ Les informations contenues dans ce jeu de données concernent les trois parties,
 
 ![schema](https://github.com/SGMAP-AGD/DAMIR/blob/master/image_wiki/schema_acte.png)
 
-Les éléments ci-dessous, sont les éléments présents dans la base de données DAMIR, elle ne présume pas de ce que l'on peut trouver dans les bases de données ouvertes.
-
 ## Actes
 
 Les actes sont décrits par la nature de la [[prestation]], la [nature de l'assurance](ASU_NAT), [complément d'acte](CPL_COD). Ils sont associés à un [[remboursement]].
