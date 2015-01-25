@@ -18,6 +18,7 @@ Chaque champ a été indexé pour permettre des recherches et extractions rapide
 Les libellés ont été reportés dans des tables "lib_xxx", exemple "lib_acu_nat".
 Les informations sur les CPAM (cpam), département (dpt), région (region) sont regroupées dans une table "cpam".
 
+
 ### Liste des variables
 
 On peut trouver la liste brute des variables (utiles pour les requêtes SQL) ci-dessous:
