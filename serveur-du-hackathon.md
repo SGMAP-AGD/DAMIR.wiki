@@ -2,7 +2,7 @@
 
 ### Se connecter
 
-On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, il suffit d'ouvrir un terminal. Sur Windows, il faut utiliser un client postgresql comme [pg_admin](http://www.pgadmin.org/download/windows.php): 
+On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, il suffit d'ouvrir un terminal. Sur Windows, il faut utiliser un client postgresql comme [pgAdmin](http://www.pgadmin.org/download/windows.php): 
 
     psql -h 192.168.1.200 -d damir -U hackdds
 
