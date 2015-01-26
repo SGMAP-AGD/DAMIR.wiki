@@ -66,3 +66,11 @@ Les tables r_AAAAMM sont aussi regroupées au sein d'une table virtuelle r_full.
 ###Tables annexes (libellés)
 Les tables lib_xxx contiennent les libellés correspondants aux valeurs présentes dans les tables r_AAAAMM.
 La table cpam contient aussi le numéro de département et de région de chaque CPAM ainsi que leur libellé.
+
+##Quelques statistiques
+Voici une compilation de quelques chiffres de l'activité du serveur durant le hackathon (chiffres à 16h40):
+
+* plus de 500.000 requêtes SQL traitées dont
+* un volume de données échangé sur le réseau ethernet de plus de 600Go
+* un pic à plus de 800Mbps sur le réseau gigabit ethernet
+* un maximum de 87 utilisateurs connectés en simultané
