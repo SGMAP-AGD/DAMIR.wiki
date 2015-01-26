@@ -37,3 +37,5 @@ Voici une liste de jeux de données qui peuvent être appariés avec les donnée
 * [Base des accidents de la route](https://www.data.gouv.fr/fr/datasets/base-de-donnees-accidents-corporels-de-la-circulation-sur-6-annees/)
 
 * [Données météorologiques](https://github.com/SGMAP-AGD/DAMIR/tree/master/fichiers_supplementaires/meteo)
+
+* [Démographie annuelle des professionnels de santé](http://www.ameli.fr/l-assurance-maladie/statistiques-et-publications/donnees-statistiques/professionnels-de-sante-liberaux/donnees-annuelles/demographie-des-professionnels-de-sante.php)
