@@ -6,7 +6,7 @@ On peut se connecter au serveur grâce à la commande `psql`. Sur Linux et Mac, 
 
     psql -h 192.168.1.200 -d damir -U hackdds
 
-Il faut ensuite rentrer le mot de passe: hackdds
+Il faut ensuite rentrer le mot de passe: **hackdds**
 
 ### Faire des requêtes
 
