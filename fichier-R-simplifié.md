@@ -10,9 +10,9 @@ Une autre simplification pourrait venir des variables "regroupement de spéciali
 
 ###Accès via postgresql durant le hackathon
 Accès par postgresql sur le serveur mis à disposition:
-- une table par mois nommée r_AAAAMM, exemple: **r_201001**
-- une table sur l'ensemble de la période + colonne "mois" indiquant la période: **r_full**
-- une vue SQL sur l'ensemble de la période + colonnes géographiques (département et région): **r_full_geo**
+- **r_AAAAMM** : une table par mois nommée r_AAAAMM, exemple: **r_201001**
+- **r_full** : une table sur l'ensemble de la période + colonne "mois" indiquant la période
+- **r_full_geo** : une vue SQL sur l'ensemble de la période + colonnes géographiques (département et région)
 
 Chaque champ a été indexé pour permettre des recherches et extractions rapides.
 
