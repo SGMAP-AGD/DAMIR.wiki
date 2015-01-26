@@ -70,7 +70,8 @@ La table cpam contient aussi le numéro de département et de région de chaque 
 ##Quelques statistiques
 Voici une compilation de quelques chiffres de l'activité du serveur durant le hackathon (chiffres à 16h45):
 
-* plus de 800.000 requêtes SQL traitées
-* un volume de données échangé sur le réseau ethernet de plus de 600Go
+* plus de 1 million de requêtes SQL traitées dans la journée
+* un volume de données échangé sur le réseau ethernet de plus de 650Go
 * un pic à plus de 800Mbps sur le réseau gigabit ethernet
 * un maximum de 87 utilisateurs connectés en simultané
+* environ 400m de câbles Ethernet...
