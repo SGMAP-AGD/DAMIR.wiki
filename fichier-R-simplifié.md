@@ -16,7 +16,7 @@ Accès par postgresql sur le serveur mis à disposition:
 
 Chaque champ a été indexé pour permettre des recherches et extractions rapides.
 
-Les libellés ont été reportés dans des tables "lib_xxx", exemple "lib_acu_nat".
+Les libellés ont été reportés dans des tables "lib_xxx", exemple "lib_asu_nat".
 Les informations sur les CPAM (cpam), département (dpt), région (region) sont regroupées dans une table "cpam".
 
 
