@@ -12,6 +12,7 @@ Une autre simplification pourrait venir des variables "regroupement de spéciali
 Accès par postgresql sur le serveur mis à disposition:
 - une table par mois nommée r_AAAAMM, exemple: r_201001
 - une table sur l'ensemble de la période: r_full
+- une vue SQL sur l'ensemble de la période + colonnes géographiques (département et région): r_full_geo
 
 Chaque champ a été indexé pour permettre des recherches et extractions rapides.
 
