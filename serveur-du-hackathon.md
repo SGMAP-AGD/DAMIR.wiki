@@ -68,9 +68,9 @@ Les tables lib_xxx contiennent les libellés correspondants aux valeurs présent
 La table cpam contient aussi le numéro de département et de région de chaque CPAM ainsi que leur libellé.
 
 ##Quelques statistiques
-Voici une compilation de quelques chiffres de l'activité du serveur durant le hackathon (chiffres à 16h40):
+Voici une compilation de quelques chiffres de l'activité du serveur durant le hackathon (chiffres à 16h45):
 
-* plus de 500.000 requêtes SQL traitées dont
+* plus de 800.000 requêtes SQL traitées
 * un volume de données échangé sur le réseau ethernet de plus de 600Go
 * un pic à plus de 800Mbps sur le réseau gigabit ethernet
 * un maximum de 87 utilisateurs connectés en simultané
